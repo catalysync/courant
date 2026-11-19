@@ -63,6 +63,7 @@ const PlaylistHeaderSectionSuspense = ({ playlistId }: PlaylistHeaderSectionProp
           variant="outline"
           size="icon"
           className="rounded-full"
+          aria-label="Delete playlist"
           onClick={() => remove.mutate({ id: playlistId })}
           disabled={remove.isPending}
         >

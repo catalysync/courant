@@ -9,6 +9,7 @@ import {
   ChevronDownIcon,
   ChevronUpIcon,
   Clock3Icon,
+  FlagIcon,
   MessageSquareIcon,
   MoreVerticalIcon,
   PencilIcon,
@@ -33,6 +34,7 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { useSession } from "@/lib/auth-client";
+import { ReportDialog } from "@/modules/reports/ui/components/report-button";
 
 import { CommentForm } from "./comment-form";
 import { CommentReplies } from "./comment-replies";
@@ -61,9 +63,12 @@ export const CommentItem = ({
   const [isRepliesOpen, setIsRepliesOpen] = useState(false);
   const [isEditing, setIsEditing] = useState(false);
   const [editValue, setEditValue] = useState(comment.value);
+  const [reportOpen, setReportOpen] = useState(false);
 
   const isOwner = userId === comment.user.id;
   const isVideoOwner = !!userId && userId === videoOwnerId;
+  // Client session type omits the role field; the server enforces admin on removeComment.
+  const isAdmin = (session?.user as { role?: string } | undefined)?.role === "admin";
 
   const utils = trpc.useUtils();
 
@@ -104,6 +109,14 @@ export const CommentItem = ({
         router.push("/sign-in");
       }
     },
+  });
+
+  const removeAsAdmin = trpc.admin.removeComment.useMutation({
+    onSuccess: () => {
+      toast.success("Comment removed");
+      utils.comments.getMany.invalidate({ videoId: comment.videoId });
+    },
+    onError: () => toast.error("Could not remove comment"),
   });
 
   const like = trpc.commentReactions.like.useMutation({
@@ -232,7 +245,7 @@ export const CommentItem = ({
         </div>
         <DropdownMenu modal={false}>
           <DropdownMenuTrigger asChild>
-            <Button variant="ghost" size="icon" className="size-8">
+            <Button variant="ghost" size="icon" className="size-8" aria-label="Comment actions">
               <MoreVerticalIcon />
             </Button>
           </DropdownMenuTrigger>
@@ -262,6 +275,25 @@ export const CommentItem = ({
               >
                 <Trash2Icon className="size-4" />
                 Delete
+              </DropdownMenuItem>
+            )}
+            {!isOwner && !!userId && (
+              <DropdownMenuItem onSelect={() => setReportOpen(true)}>
+                <FlagIcon className="size-4" />
+                Report
+              </DropdownMenuItem>
+            )}
+            {isAdmin && (
+              <DropdownMenuItem
+                disabled={removeAsAdmin.isPending}
+                onSelect={() => {
+                  if (window.confirm("Remove this comment as a moderator?")) {
+                    removeAsAdmin.mutate({ commentId: comment.id });
+                  }
+                }}
+              >
+                <Trash2Icon className="size-4" />
+                Remove (moderator)
               </DropdownMenuItem>
             )}
             {isVideoOwner && (
@@ -316,6 +348,11 @@ export const CommentItem = ({
           videoOwnerId={videoOwnerId}
         />
       )}
+      <ReportDialog
+        open={reportOpen}
+        onOpenChange={setReportOpen}
+        commentId={comment.id}
+      />
     </div>
   );
 };

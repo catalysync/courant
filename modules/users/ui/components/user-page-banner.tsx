@@ -44,6 +44,7 @@ export const UserPageBanner = ({ user }: UserPageBannerProps) => {
                        bg-black/50 hover:bg-black/50 opacity-100
                        md:opacity-0 group-hover:opacity-100
                        transition-opacity duration-300"
+            aria-label="Change channel banner"
             onClick={() => setUploadOpen(true)}
           >
             <Edit2Icon className="size-4 text-white" />

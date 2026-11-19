@@ -152,7 +152,7 @@ export const SearchInput = () => {
           type="text"
           placeholder="Search"
           className="w-full pl-4 py-2 pr-12 rounded-l-full border border-input bg-muted/50
-             text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-teal-500"
+             text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-ring"
         />
         {value && (
           <Button
@@ -174,7 +174,7 @@ export const SearchInput = () => {
         className="px-5 py-2.5 bg-muted border border-l-0 rounded-r-full
              hover:bg-accent disabled:opacity-50 disabled:cursor-not-allowed"
       >
-        <SearchIcon className="size-5 text-teal-500" />
+        <SearchIcon className="size-5 text-foreground" />
       </button>
 
       {showDropdown && (

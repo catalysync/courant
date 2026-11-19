@@ -23,6 +23,7 @@ export const PlaylistsView = () => {
           variant="outline"
           size="icon"
           className="rounded-full"
+          aria-label="Create playlist"
           onClick={() => setCreateModalOpen(true)}
         >
           <PlusIcon />

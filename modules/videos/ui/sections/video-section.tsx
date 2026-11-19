@@ -12,20 +12,28 @@ import { VideoBanner } from "../components/video-banner";
 import { useSession } from "@/lib/auth-client";
 import { VideoTopRow } from "../components/video-top-row";
 import { VideoPlayer } from "../components/video-player";
+import { useCaptionTracks } from "../components/caption-tracks";
 import { WatchParty } from "../components/watch-party";
 import { ErrorState } from "@/components/error-state";
 import { LeadGate } from "../components/lead-gate";
 import { requestSeek } from "@/lib/playback-time";
+import { PAGE_DEFAULT_LIMIT } from "@/lib/constants";
 
 interface VideoSectionProps {
   videoId: string;
+  theaterMode?: boolean;
+  onToggleTheater?: () => void;
 }
 
-export const VideoSection = ({ videoId }: VideoSectionProps) => {
+export const VideoSection = ({ videoId, theaterMode, onToggleTheater }: VideoSectionProps) => {
   return (
     <Suspense fallback={<VideoSkeleton />}>
       <ErrorBoundary fallback={<ErrorState />}>
-        <VideoSectionSuspense videoId={videoId} />
+        <VideoSectionSuspense
+          videoId={videoId}
+          theaterMode={theaterMode}
+          onToggleTheater={onToggleTheater}
+        />
       </ErrorBoundary>
     </Suspense>
   );
@@ -35,7 +43,7 @@ const VideoSkeleton = () => {
   return <Skeleton />;
 };
 
-const VideoSectionSuspense = ({ videoId }: VideoSectionProps) => {
+const VideoSectionSuspense = ({ videoId, theaterMode, onToggleTheater }: VideoSectionProps) => {
   const { data: session } = useSession();
   const isSignedIn = !!session?.user;
 
@@ -64,6 +72,33 @@ const VideoSectionSuspense = ({ videoId }: VideoSectionProps) => {
     { videoId },
     { enabled: access === "full" },
   );
+
+  // Viewer may load the stream (not paywalled). Captions and up-next wait for this so
+  // transcript text and suggestions are never fetched for a locked video.
+  const paywallOpen =
+    !!paywall.data && (paywall.data.monetizationType === "free" || paywall.data.hasAccess);
+  const unlocked = access === "owner" || (access === "full" && paywallOpen) || !!verifiedSrc;
+  const captionTracks = useCaptionTracks(videoId, unlocked);
+
+  const upNextQuery = trpc.suggestions.getMany.useInfiniteQuery(
+    { videoId, limit: PAGE_DEFAULT_LIMIT },
+    {
+      enabled: unlocked,
+      getNextPageParam: (lastPage) => lastPage.nextCursor,
+    },
+  );
+  // Suggestions are not filtered against the current video, so skip it here.
+  const upNextItem = upNextQuery.data?.pages
+    .flatMap((page) => page.items)
+    .find((item) => item.id !== videoId);
+  const upNext = upNextItem
+    ? {
+        id: upNextItem.id,
+        title: upNextItem.title,
+        href: `/videos/${upNextItem.id}`,
+        thumbnailUrl: upNextItem.thumbnailUrl,
+      }
+    : null;
   const checkout = trpc.payments.createVideoCheckout.useMutation({
     onSuccess: (data) => {
       window.location.href = data.url;
@@ -148,6 +183,18 @@ const VideoSectionSuspense = ({ videoId }: VideoSectionProps) => {
     );
   }
 
+  // Hold the player until the paywall check answers, so a locked video never starts loading.
+  if (access === "full" && paywall.isPending) {
+    return (
+      <>
+        <div className="aspect-video bg-black rounded-xl overflow-hidden flex items-center justify-center text-white/50 text-sm">
+          Loading…
+        </div>
+        <VideoTopRow video={video} />
+      </>
+    );
+  }
+
   const canPlay = access === "owner" || access === "full" || !!verifiedSrc;
 
   // Lead-gated videos require an email before playback (owners skip the gate).
@@ -197,6 +244,7 @@ const VideoSectionSuspense = ({ videoId }: VideoSectionProps) => {
         className={cn(
           "aspect-video bg-black rounded-xl overflow-hidden relative",
           video.streamStatus !== "ready" && "rounded-b-none",
+          theaterMode && "max-h-[80vh]",
         )}
       >
         {canPlay ? (
@@ -207,6 +255,10 @@ const VideoSectionSuspense = ({ videoId }: VideoSectionProps) => {
             uid={video.streamUid}
             src={verifiedSrc ?? undefined}
             thumbnailUrl={video.thumbnailUrl}
+            captionTracks={captionTracks}
+            upNext={upNext}
+            theaterMode={theaterMode}
+            onToggleTheater={onToggleTheater}
           />
         ) : (
           <div className="w-full h-full flex items-center justify-center text-white/50 text-sm">

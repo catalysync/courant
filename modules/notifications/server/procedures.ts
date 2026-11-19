@@ -2,7 +2,7 @@ import { database } from "@/database";
 import { notifications, user, videos, comments } from "@/database/schema";
 import { createTRPCRouter, protectedProcedure } from "@/trpc/init";
 import { z } from "zod";
-import { and, count, desc, eq, getTableColumns, isNull, lt, or } from "drizzle-orm";
+import { and, count, desc, eq, getTableColumns, inArray, isNull, lt, or } from "drizzle-orm";
 import type { notificationType } from "@/database/schema";
 
 /** Create a notification for a recipient. Fire-and-forget; caller handles errors. */
@@ -93,6 +93,25 @@ export const notificationsRouter = createTRPCRouter({
         .returning();
 
       return updated;
+    }),
+
+  /** Bulk mark: only the caller's own unread rows among the given ids are updated. */
+  markManyAsRead: protectedProcedure
+    .input(z.object({ ids: z.array(z.string().uuid()).min(1).max(100) }))
+    .mutation(async ({ ctx, input }) => {
+      const updated = await database
+        .update(notifications)
+        .set({ readAt: new Date() })
+        .where(
+          and(
+            inArray(notifications.id, input.ids),
+            eq(notifications.userId, ctx.user.id),
+            isNull(notifications.readAt),
+          ),
+        )
+        .returning({ id: notifications.id });
+
+      return { count: updated.length };
     }),
 
   markAllAsRead: protectedProcedure.mutation(async ({ ctx }) => {

@@ -73,6 +73,7 @@ const CollabPlaylistSectionSuspense = ({ playlistId }: CollabPlaylistSectionProp
                 type="button"
                 variant="ghost"
                 size="icon"
+                aria-label={`Remove ${m.member.name}`}
                 onClick={() => removeMember.mutate({ playlistId, userId: m.userId })}
               >
                 <Trash2Icon className="size-4" />
@@ -87,6 +88,7 @@ const CollabPlaylistSectionSuspense = ({ playlistId }: CollabPlaylistSectionProp
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           placeholder="Invite by email"
+          aria-label="Invite by email"
           className="h-9"
         />
         <Button

@@ -37,8 +37,8 @@ if (process.env.GITHUB_CLIENT_ID && process.env.GITHUB_CLIENT_SECRET) {
 const adminEmails = new Set(
   (process.env.ADMIN_EMAILS ?? "")
     .split(/[\s,;]+/)
-    .map((e) => e.trim().toLowerCase())
-    .filter((e) => /^[^@\s]+@[^@\s]+$/.test(e)),
+    .map((e: string) => e.trim().toLowerCase())
+    .filter((e: string) => /^[^@\s]+@[^@\s]+$/.test(e)),
 );
 
 // ---------------------------------------------------------------------------

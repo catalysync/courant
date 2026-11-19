@@ -79,6 +79,7 @@ export const PlaylistAddModal = ({ open, onOpenChange, videoId }: PlaylistAddMod
                     addVideo.mutate({ playlistId: playlist.id, videoId });
                   }
                 }}
+                aria-pressed={playlist.containsVideo}
                 disabled={removeVideo.isPending || addVideo.isPending}
               >
                 {playlist.containsVideo ? (

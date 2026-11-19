@@ -4,7 +4,7 @@ import { Loader2Icon, PlusIcon } from "lucide-react";
 import { trpc } from "@/trpc/client";
 import { toast } from "sonner";
 import { ResponsiveModal } from "@/components/responsive-modal";
-import { StudioUploader } from "./studio-uploader";
+import { StudioUploader, describeUploadError } from "./studio-uploader";
 import { useRouter } from "next/navigation";
 
 export const StudioUploadModal = () => {
@@ -17,7 +17,7 @@ export const StudioUploadModal = () => {
       trpcUtils.studio.getMany.invalidate();
     },
     onError: (error) => {
-      toast.error(error.message);
+      toast.error(describeUploadError(error.message, "Could not start the upload"));
     },
   });
 
@@ -38,7 +38,11 @@ export const StudioUploadModal = () => {
         }}
       >
         {create.data?.url ? (
-          <StudioUploader endpoint={create.data.url} onSuccess={onSuccess} />
+          <StudioUploader
+            endpoint={create.data.url}
+            onSuccess={onSuccess}
+            onRetry={() => create.mutate()}
+          />
         ) : (
           <Loader2Icon />
         )}

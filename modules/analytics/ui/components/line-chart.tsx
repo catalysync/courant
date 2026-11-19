@@ -70,7 +70,7 @@ export const LineChart = ({
         x2={width - padding}
         y1={y}
         y2={y}
-        stroke="hsl(var(--border))"
+        style={{ stroke: "var(--border)" }}
         strokeWidth={1}
         vectorEffect="non-scaling-stroke"
       />
@@ -87,12 +87,12 @@ export const LineChart = ({
     >
       {gridLines}
       {area && (
-        <path d={areaPath} fill="hsl(var(--primary) / 0.12)" stroke="none" />
+        <path d={areaPath} style={{ fill: "var(--primary)", fillOpacity: 0.12 }} stroke="none" />
       )}
       <polyline
         points={points}
         fill="none"
-        stroke="hsl(var(--primary))"
+        style={{ stroke: "var(--primary)" }}
         strokeWidth={2}
         strokeLinejoin="round"
         strokeLinecap="round"

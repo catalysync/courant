@@ -60,7 +60,7 @@ export const NotificationsBell = () => {
   return (
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
-        <Button variant="ghost" size="icon" className="relative rounded-full" aria-label="Notifications">
+        <Button variant="ghost" size="icon" className="relative rounded-full" aria-label={(unread.data ?? 0) > 0 ? `Notifications, ${unread.data} unread` : "Notifications"}>
           <BellIcon className="size-5" />
           {(unread.data ?? 0) > 0 && (
             <span className="absolute -top-0.5 -right-0.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-red-500 px-1 text-[10px] font-bold text-white">

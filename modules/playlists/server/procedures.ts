@@ -1,7 +1,7 @@
 import { database } from "@/database";
 import { z } from "zod";
 import { TRPCError } from "@trpc/server";
-import { and, desc, eq, getTableColumns, lt, or, sql } from "drizzle-orm";
+import { and, desc, eq, getTableColumns, inArray, lt, or, sql } from "drizzle-orm";
 
 import { baseProcedure, createTRPCRouter, protectedProcedure } from "@/trpc/init";
 import {
@@ -162,6 +162,39 @@ export const playlistsRouter = createTRPCRouter({
       }
 
       return deletedPlaylistVideo;
+    }),
+  /** Bulk remove: owner removes several videos from one playlist in a single call. */
+  removeVideos: protectedProcedure
+    .input(
+      z.object({
+        playlistId: z.string().uuid(),
+        videoIds: z.array(z.string().uuid()).min(1).max(200),
+      }),
+    )
+    .mutation(async ({ input, ctx }) => {
+      const { playlistId, videoIds } = input;
+      const { id: userId } = ctx.user;
+
+      const [existingPlaylist] = await database
+        .select()
+        .from(playlists)
+        .where(and(eq(playlists.id, playlistId), eq(playlists.userId, userId)));
+
+      if (!existingPlaylist) {
+        throw new TRPCError({ code: "NOT_FOUND" });
+      }
+
+      const deleted = await database
+        .delete(playlistVideos)
+        .where(
+          and(
+            eq(playlistVideos.playlistId, playlistId),
+            inArray(playlistVideos.videoId, videoIds),
+          ),
+        )
+        .returning({ videoId: playlistVideos.videoId });
+
+      return { count: deleted.length, playlistId, videoIds: deleted.map((d) => d.videoId) };
     }),
   addVideo: protectedProcedure
     .input(z.object({ playlistId: z.string().uuid(), videoId: z.string().uuid() }))

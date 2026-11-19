@@ -1,0 +1,29 @@
+---
+title: Deployment
+description: How Courant is deployed on Cloudflare
+---
+
+## Architecture
+
+Courant runs 100% on Cloudflare:
+
+| Layer | Service |
+| --- | --- |
+| App | Next.js on Workers (OpenNext) |
+| Database | D1 (SQLite) |
+| Storage | R2 |
+| Video | Stream |
+| AI | Workers AI |
+| Auth | Better Auth (self-hosted on D1) |
+| Real-time | Durable Objects + Queues |
+
+## Services
+
+- **`courant`** — the main Next.js worker (custom domain `courant.nagara.cloud`).
+- **`courant-services`** — watch parties (WebSocket Durable Objects) + async jobs.
+- **`courant-keepwarm`** — 1-minute cron keep-warm.
+
+## Environment
+
+Secrets live as Worker secrets (`BETTER_AUTH_SECRET`, `CF_API_TOKEN`, etc.).
+`NEXT_PUBLIC_*` vars are inlined at build time via `wrangler.jsonc`.

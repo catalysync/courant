@@ -14,19 +14,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-
-const LANGUAGES: Record<string, string> = {
-  en: "English",
-  es: "Spanish",
-  fr: "French",
-  pt: "Portuguese",
-  de: "German",
-  hi: "Hindi",
-  ar: "Arabic",
-  zh: "Chinese",
-  ja: "Japanese",
-  ko: "Korean",
-};
+import { LANGUAGE_NAMES as LANGUAGES } from "../components/caption-tracks";
 
 interface TranscriptSectionProps {
   videoId: string;
