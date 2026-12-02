@@ -21,3 +21,5 @@ STREAM_WEBHOOK_SECRET=
 NEXT_PUBLIC_APP_URL=http://localhost:3000
 # Stream customer subdomain code (public) — set after Stream is activated
 NEXT_PUBLIC_STREAM_CUSTOMER_CODE=
+# OpenCode Console API key for AI features (courant app: titles, chapters, translation, moderation, search; courant-services: metadata refinement). Placeholder only.
+OPENCODE_API_KEY=

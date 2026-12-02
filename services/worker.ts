@@ -1,7 +1,7 @@
 // courant-services
 // Independent from the OpenNext worker. Handles:
 //   - Real-time watch rooms (Durable Objects + WebSockets): presence, chat, synced playback.
-//   - Async jobs (Cloudflare Queues): AI metadata refinement via Workers AI.
+//   - Async jobs (Cloudflare Queues): AI metadata refinement via the OpenCode API (env.OPENCODE_API_KEY).
 //
 // WebSocket protocol (JSON):
 //   client -> server: { type: "join", userId, name, isHost }
@@ -13,6 +13,8 @@
 //   server -> client: { type: "presence", members: [{id,name,isHost}] }
 //                     { type: "chat", userId, name, text, ts }
 //                     { type: "state", isPlaying, positionSec, speed }
+
+import { chat } from "./opencode-client";
 
 interface Member {
   name: string;
@@ -157,7 +159,8 @@ export class WatchRoom {
 
 interface Env {
   DB: D1Database;
-  AI: any;
+  /** OpenCode Console key (Worker secret). When unset, AI refinement is skipped gracefully. */
+  OPENCODE_API_KEY?: string;
   WATCH_ROOM: DurableObjectNamespace;
   JOBS: any;
 }
@@ -201,15 +204,22 @@ export default {
         video.description ?? ""
       }". Reply as JSON: {"title": "...", "description": "..."}`;
 
-    const completion = await env.AI.run("@cf/meta/llama-3.1-8b-instruct", {
-      messages: [{ role: "user", content: prompt }],
-      max_tokens: 200,
+    // deepseek-v4.1-flash is a reasoning model, so give it room (>= 800 tokens) before the JSON answer.
+    const completion = await chat(env, [{ role: "user", content: prompt }], {
+      maxTokens: 1000,
       temperature: 0.7,
+      json: true,
+      userAgent: "courant-services/1.0",
     });
+    if (completion.ok === false) {
+      // AI temporarily unavailable (missing key, rate limit, upstream error): leave the video as is.
+      console.warn("refine_metadata: AI temporarily unavailable", completion.code, completion.detail ?? "");
+      return;
+    }
 
     let parsed: any = null;
     try {
-      const text = (completion?.content?.[0]?.text ?? "").replace(/```json|```/g, "").trim();
+      const text = completion.text.replace(/```json|```/g, "").trim();
       parsed = JSON.parse(text);
     } catch {
       /* model didn't return valid JSON; skip */
