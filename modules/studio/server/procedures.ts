@@ -81,7 +81,7 @@ export const studioRouter = createTRPCRouter({
       return { items, nextCursor };
     }),
 
-  /** Generate a video title from a description (Workers AI). */
+  /** Generate a video title from a description (OpenCode AI). */
   generateTitle: protectedProcedure
     .input(z.object({ description: z.string().min(1) }))
     .mutation(async ({ input }) => {
@@ -92,7 +92,7 @@ export const studioRouter = createTRPCRouter({
       return { title };
     }),
 
-  /** Generate a video description from a title (Workers AI). */
+  /** Generate a video description from a title (OpenCode AI). */
   generateDescription: protectedProcedure
     .input(z.object({ title: z.string().min(1) }))
     .mutation(async ({ input }) => {
@@ -103,7 +103,7 @@ export const studioRouter = createTRPCRouter({
       return { description };
     }),
 
-  /** Generate a custom thumbnail image and attach it to a video (Workers AI + R2). */
+  /** Generate a custom thumbnail image and attach it to a video (currently unavailable: no image model since Workers AI was retired). */
   generateThumbnail: protectedProcedure
     .input(z.object({ videoId: z.string().uuid(), prompt: z.string().min(1) }))
     .mutation(async ({ ctx, input }) => {

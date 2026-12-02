@@ -9,7 +9,7 @@ import {
   videoEmbeddings,
   videos,
 } from "@/database/schema";
-import { embed, generateChapters, generateText, moderateText } from "@/lib/ai";
+import { embed, EMBED_MODEL, generateChapters, generateText, moderateText } from "@/lib/ai";
 import { baseProcedure, createTRPCRouter, protectedProcedure } from "@/trpc/init";
 import { z } from "zod";
 
@@ -176,11 +176,11 @@ export const aiRouter = createTRPCRouter({
         .values({
           videoId: input.videoId,
           embedding: JSON.stringify(vector),
-          model: "bge-base-en-v1.5",
+          model: EMBED_MODEL,
         })
         .onConflictDoUpdate({
           target: videoEmbeddings.videoId,
-          set: { embedding: JSON.stringify(vector), updatedAt: new Date() },
+          set: { embedding: JSON.stringify(vector), model: EMBED_MODEL, updatedAt: new Date() },
         });
       return { ok: true };
     }),
@@ -189,8 +189,15 @@ export const aiRouter = createTRPCRouter({
     .input(z.object({ query: z.string().min(1).max(200), limit: z.number().min(1).max(50).default(20) }))
     .query(async ({ input }) => {
       try {
+        // Only compare vectors from the current embedding model. Rows embedded with the retired
+        // Workers AI model (bge-base-en-v1.5) live in a different vector space and are skipped
+        // until refreshed; with none left, semantic search reports itself as unused.
+        const rows = await database
+          .select()
+          .from(videoEmbeddings)
+          .where(eq(videoEmbeddings.model, EMBED_MODEL));
+        if (!rows.length) return { items: [], usedSemantic: false };
         const queryVector = await embed(input.query);
-        const rows = await database.select().from(videoEmbeddings);
 
         const scored = rows
           .map((r) => {
@@ -260,7 +267,7 @@ export const aiRouter = createTRPCRouter({
       return { items: matches };
     }),
 
-  /** Translate the English transcript to another language (Workers AI). */
+  /** Translate the English transcript to another language (OpenCode AI). */
   translateTranscript: protectedProcedure
     .input(
       z.object({

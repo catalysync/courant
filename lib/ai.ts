@@ -1,59 +1,77 @@
 import "server-only";
 import { getCloudflareContext } from "@opennextjs/cloudflare";
+import { TRPCError } from "@trpc/server";
+
+import {
+  AI_UNAVAILABLE_MESSAGE,
+  chat,
+  DEFAULT_CHAT_MODEL,
+  embed as openCodeEmbed,
+  type AiFailure,
+  type OpenCodeEnv,
+} from "@/lib/opencode-client";
 
 /**
- * Workers AI helpers. Uses the `AI` binding (env.AI) directly — no AI Gateway.
+ * AI helpers backed by the OpenCode Console inference API (Workers AI was retired on 2026-12-01).
+ * The key is read only from env.OPENCODE_API_KEY (a Worker secret). When it is missing or the
+ * upstream fails, callers get a TRPCError SERVICE_UNAVAILABLE ("AI temporarily unavailable"),
+ * never an unhandled crash.
  */
 
-const TEXT_MODEL = process.env.AI_TEXT_MODEL ?? "@cf/meta/llama-3.1-8b-instruct";
-const IMAGE_MODEL = process.env.AI_IMAGE_MODEL ?? "@cf/black-forest-labs/flux-1-schnell";
-const EMBED_MODEL = process.env.AI_EMBED_MODEL ?? "@cf/baai/bge-base-en-v1.5";
+const TEXT_MODEL = process.env.AI_TEXT_MODEL ?? DEFAULT_CHAT_MODEL;
+/** Embedding model + dimensions; stored with each row so vectors from other models are never mixed. */
+export const EMBED_MODEL = process.env.AI_EMBED_MODEL ?? "text-embedding-3-small";
+const EMBED_DIMENSIONS = 768;
+const USER_AGENT = "courant/1.0";
 
-type AiBinding = {
-  run(model: string, input: Record<string, unknown>): Promise<Record<string, unknown>>;
-};
+function getEnv(): OpenCodeEnv {
+  let key: string | undefined;
+  try {
+    const ctx = getCloudflareContext();
+    const v = (ctx?.env as Record<string, unknown> | undefined)?.OPENCODE_API_KEY;
+    if (typeof v === "string") key = v;
+  } catch {
+    /* not running inside the Workers runtime */
+  }
+  return { OPENCODE_API_KEY: key ?? process.env.OPENCODE_API_KEY };
+}
 
-function getAi(): AiBinding {
-  const ctx = getCloudflareContext();
-  const ai = ctx?.env?.AI as AiBinding | undefined;
-  if (!ai) throw new Error("Workers AI binding `AI` is not available");
-  return ai;
+function unavailable(f: AiFailure): never {
+  console.error("ai_unavailable", f.code, f.status ?? "", f.detail ?? "");
+  throw new TRPCError({ code: "SERVICE_UNAVAILABLE", message: AI_UNAVAILABLE_MESSAGE });
 }
 
 export async function generateText(system: string, prompt: string): Promise<string> {
-  const ai = getAi();
-  const result = await ai.run(TEXT_MODEL, {
-    messages: [
+  const result = await chat(
+    getEnv(),
+    [
       { role: "system", content: system },
       { role: "user", content: prompt },
     ],
-    max_tokens: 1024,
-  });
-  const text = typeof result.response === "string" ? result.response : "";
-  return text.trim();
+    // deepseek-v4.1-flash is a reasoning model: leave room beyond the visible answer.
+    { model: TEXT_MODEL, maxTokens: 2048, userAgent: USER_AGENT, timeoutMs: 30_000 },
+  );
+  if (result.ok === false) unavailable(result);
+  return result.text.trim();
 }
 
-/** Returns PNG bytes (Workers AI image models return a base64-encoded PNG). */
-export async function generateImage(prompt: string): Promise<Uint8Array> {
-  const ai = getAi();
-  const result = await ai.run(IMAGE_MODEL, { prompt });
-  const b64 = result.image;
-  if (typeof b64 === "string") {
-    return Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
-  }
-  throw new Error("Image generation returned no data");
+/**
+ * Image generation is not available: the previous Workers AI model (flux-1-schnell) is retired and no
+ * OpenCode image model has been approved. Fails with "AI temporarily unavailable".
+ */
+export async function generateImage(_prompt: string): Promise<Uint8Array> {
+  throw new TRPCError({ code: "SERVICE_UNAVAILABLE", message: AI_UNAVAILABLE_MESSAGE });
 }
 
-/** Embed a single text into a vector. Throws when the AI binding / model is unavailable. */
+/** Embed a single text into a vector. Throws TRPCError SERVICE_UNAVAILABLE when AI is unavailable. */
 export async function embed(text: string): Promise<number[]> {
-  const ai = getAi();
-  const result = (await ai.run(EMBED_MODEL, { text: [text] })) as {
-    data?: number[][];
-  };
-  if (Array.isArray(result.data) && Array.isArray(result.data[0])) {
-    return result.data[0];
-  }
-  throw new Error("Embedding returned no data");
+  const result = await openCodeEmbed(getEnv(), text, {
+    model: EMBED_MODEL,
+    dimensions: EMBED_DIMENSIONS,
+    userAgent: USER_AGENT,
+  });
+  if (result.ok === false) unavailable(result);
+  return result.vectors[0];
 }
 
 function parseJson<T>(raw: string): T | null {
