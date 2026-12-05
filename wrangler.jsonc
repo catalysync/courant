@@ -26,7 +26,38 @@
     "CF_ACCOUNT_ID": "6d5166b8b31547608cbbba06affc288b",
     "NEXT_PUBLIC_APP_URL": "https://courant.nagara.cloud",
     "NEXT_PUBLIC_SERVICES_URL": "https://courant-services.protheolabs-ai-router.workers.dev",
-    "NEXT_PUBLIC_TURNSTILE_SITE_KEY": ""
+    "NEXT_PUBLIC_TURNSTILE_SITE_KEY": "",
+    "EMAIL_FROM": "Courant <courant@mail.nagara.cloud>"
   },
-  "observability": { "enabled": true }
+  // Cloudflare Email Service (nagara.cloud is onboarded for sending). Used by lib/email.ts.
+  "send_email": [{ "name": "EMAIL", "remote": true }],
+  "observability": { "enabled": true },
+
+  // Staging: `--env staging` -> Worker courant-staging on staging.courant.nagara.cloud.
+  // Bindings are not inherited by envs in wrangler, so every one is repeated here.
+  // PR previews are rendered from this section by scripts/deploy/pr-preview.mjs (own D1 per PR).
+  "env": {
+    "staging": {
+      "routes": [{ "pattern": "staging.courant.nagara.cloud", "custom_domain": true }],
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "courant-staging",
+          "database_id": "f4409ba0-5220-4a3e-8dcd-2d8a14108eac",
+          "migrations_dir": "migrations"
+        }
+      ],
+      "r2_buckets": [{ "binding": "USER_FILES", "bucket_name": "courant-staging-assets" }],
+      "queues": { "producers": [{ "binding": "JOBS", "queue": "courant-staging-jobs" }] },
+      "send_email": [{ "name": "EMAIL", "remote": true }],
+      "vars": {
+        "CF_ACCOUNT_ID": "6d5166b8b31547608cbbba06affc288b",
+        "NEXT_PUBLIC_APP_URL": "https://staging.courant.nagara.cloud",
+        "NEXT_PUBLIC_SERVICES_URL": "https://courant-services-staging.protheolabs-ai-router.workers.dev",
+        "NEXT_PUBLIC_TURNSTILE_SITE_KEY": "",
+        "EMAIL_FROM": "Courant Staging <courant@mail.nagara.cloud>"
+      },
+      "observability": { "enabled": true }
+    }
+  }
 }

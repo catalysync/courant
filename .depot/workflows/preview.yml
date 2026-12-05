@@ -1,0 +1,61 @@
+# One Cloudflare Workers preview per PR: https://courant--pr-<n>.review.nagara.cloud
+# Same script as the manual path (scripts/deploy/README.md): deploy.mjs pr <n> builds with OpenNext, creates D1
+# courant-pr-<n> (migrations + seed) and deploys Worker courant-pr-<n>; smoke.mjs checks it; github-deployment.sh
+# posts the GitHub Deployment ("View deployment") and the PR comment. Closing the PR deletes the Worker and the D1.
+# Only PRs from branches of catalysync/courant run (the repo is public; forks never get the secrets).
+#
+# INERT until these Depot CI secrets exist (owner, once):
+#   printf '%s' "$TOKEN" | depot ci secrets add CF_PREVIEW_API_TOKEN    # Workers Scripts + Routes edit, D1 edit, R2 read/write, Email Sending; nagara.cloud zone
+#   printf '%s' "$GH"    | depot ci secrets add PREVIEW_GITHUB_TOKEN    # fine-grained: deployments + issues write on catalysync/courant
+name: preview
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, closed]
+
+concurrency:
+  group: preview-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  preview:
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: depot-ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      PR: ${{ github.event.pull_request.number }}
+      SHA: ${{ github.event.pull_request.head.sha }}
+      CLOUDFLARE_ACCOUNT_ID: 6d5166b8b31547608cbbba06affc288b
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CF_PREVIEW_API_TOKEN }}
+      GH_TOKEN: ${{ secrets.PREVIEW_GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - name: Skip when not configured
+        id: gate
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$GH_TOKEN" ]; then
+            echo "preview secrets not configured; skipping"; echo "on=false" >> "$GITHUB_OUTPUT"
+          else echo "on=true" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        if: steps.gate.outputs.on == 'true'
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+        if: steps.gate.outputs.on == 'true'
+      - name: Tear down (PR closed)
+        if: steps.gate.outputs.on == 'true' && github.event.action == 'closed'
+        run: |
+          node scripts/deploy/deploy.mjs pr-delete "$PR"
+          scripts/deploy/github-deployment.sh "$PR" "$SHA" inactive
+      - name: Build, deploy, smoke
+        if: steps.gate.outputs.on == 'true' && github.event.action != 'closed'
+        run: |
+          scripts/deploy/github-deployment.sh "$PR" "$SHA" in_progress
+          ok=0
+          GIT_SHA=${SHA:0:12} node scripts/deploy/deploy.mjs pr "$PR" && node scripts/deploy/smoke.mjs "https://courant--pr-$PR.review.nagara.cloud" && ok=1
+          scripts/deploy/github-deployment.sh "$PR" "$SHA" "$([ "$ok" = 1 ] && echo success || echo failure)"
+          [ "$ok" = 1 ]
