@@ -1,0 +1,1523 @@
+{
+ "class": "artboard",
+ "name": "5",
+ "frame": {
+  "x": 1764,
+  "y": -256.9999999999999,
+  "width": 320,
+  "height": 1024
+ },
+ "visible": true,
+ "opacity": 1,
+ "children": [
+  {
+   "class": "group",
+   "name": "Search",
+   "frame": {
+    "x": 231,
+    "y": 14.99999999999994,
+    "width": 19,
+    "height": 19
+   },
+   "visible": true,
+   "opacity": 1,
+   "children": [
+    {
+     "class": "shapeGroup",
+     "name": "Shape",
+     "frame": {
+      "x": 0,
+      "y": 0,
+      "width": 18.20531440875997,
+      "height": 18.20533184033923
+     },
+     "visible": true,
+     "opacity": 1,
+     "fills": [
+      {
+       "type": "solid",
+       "color": "#000000"
+      }
+     ],
+     "children": [
+      {
+       "class": "shapePath",
+       "name": "Path",
+       "frame": {
+        "x": 2.000520402286295,
+        "y": 2.000520312879326,
+        "width": 12,
+        "height": 12
+       },
+       "visible": true,
+       "opacity": 1
+      },
+      {
+       "class": "shapePath",
+       "name": "Path",
+       "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 18.20531440875997,
+        "height": 18.20533184033923
+       },
+       "visible": true,
+       "opacity": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "group",
+   "name": "Logo",
+   "frame": {
+    "x": 16,
+    "y": 12,
+    "width": 37,
+    "height": 25
+   },
+   "visible": true,
+   "opacity": 1,
+   "children": [
+    {
+     "class": "shapeGroup",
+     "name": "Shape",
+     "frame": {
+      "x": 0.05859195450494616,
+      "y": 0.001224057841329299,
+      "width": 36.63975413627022,
+      "height": 24.9895202314957
+     },
+     "visible": true,
+     "opacity": 1,
+     "fills": [
+      {
+       "type": "solid",
+       "color": "#ff0000"
+      }
+     ],
+     "children": [
+      {
+       "class": "shapePath",
+       "name": "Path",
+       "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 36.63975413627022,
+        "height": 24.9895202314957
+       },
+       "visible": true,
+       "opacity": 1
+      },
+      {
+       "class": "shapePath",
+       "name": "Path",
+       "frame": {
+        "x": 14.71259889312896,
+        "y": 7.162691036498292,
+        "width": 9.35907436297452,
+        "height": 10.60141509433963
+       },
+       "visible": true,
+       "opacity": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "shapeGroup",
+   "name": "Combined Shape",
+   "frame": {
+    "x": 295,
+    "y": 14.99999999999994,
+    "width": 5,
+    "height": 19
+   },
+   "visible": true,
+   "opacity": 1,
+   "fills": [
+    {
+     "type": "solid",
+     "color": "#000000"
+    }
+   ],
+   "children": [
+    {
+     "class": "oval",
+     "name": "Oval",
+     "frame": {
+      "x": 0,
+      "y": 14,
+      "width": 5,
+      "height": 5
+     },
+     "visible": true,
+     "opacity": 1,
+     "fills": [
+      {
+       "type": "solid",
+       "color": "#000000"
+      }
+     ]
+    },
+    {
+     "class": "oval",
+     "name": "Oval",
+     "frame": {
+      "x": 0,
+      "y": 7,
+      "width": 5,
+      "height": 5
+     },
+     "visible": true,
+     "opacity": 1,
+     "fills": [
+      {
+       "type": "solid",
+       "color": "#000000"
+      }
+     ]
+    },
+    {
+     "class": "oval",
+     "name": "Oval",
+     "frame": {
+      "x": 0,
+      "y": 0,
+      "width": 5,
+      "height": 5
+     },
+     "visible": true,
+     "opacity": 1,
+     "fills": [
+      {
+       "type": "solid",
+       "color": "#000000"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "group",
+   "name": "Cover",
+   "frame": {
+    "x": 0,
+    "y": 59.99999999999994,
+    "width": 320,
+    "height": 100
+   },
+   "visible": true,
+   "opacity": 1,
+   "children": [
+    {
+     "class": "rectangle",
+     "name": "Cover",
+     "frame": {
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 100
+     },
+     "visible": true,
+     "opacity": 1,
+     "fills": [
+      {
+       "type": "image",
+       "ref": "images/aef9f5801bb7c388c6c2fde510888dee663324be.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "group",
+   "name": "Margaret Phelps",
+   "frame": {
+    "x": 16,
+    "y": 124.9999999999999,
+    "width": 158,
+    "height": 116.0000000000001
+   },
+   "visible": true,
+   "opacity": 1,
+   "children": [
+    {
+     "class": "oval",
+     "name": "Oval",
+     "frame": {
+      "x": 0,
+      "y": 0,
+      "width": 70,
+      "height": 70
+     },
+     "visible": true,
+     "opacity": 1,
+     "fills": [
+      {
+       "type": "image",
+       "ref": "images/62dcae6ea3c338c0fa2ff13dd993d6f943994756.png"
+      }
+     ]
+    },
+    {
+     "class": "text",
+     "name": "Margaret Phelps",
+     "frame": {
+      "x": 0,
+      "y": 72.00000000000011,
+      "width": 158,
+      "height": 25
+     },
+     "visible": true,
+     "opacity": 1,
+     "text": {
+      "string": "Margaret Phelps",
+      "runs": [
+       {
+        "text": "Margaret Phelps",
+        "font": "Muli-Bold",
+        "size": 20,
+        "color": "#19202c",
+        "lineHeight": null,
+        "letterSpacing": null
+       }
+      ]
+     }
+    },
+    {
+     "class": "text",
+     "name": "245K subscribed",
+     "frame": {
+      "x": 0,
+      "y": 101.0000000000001,
+      "width": 93,
+      "height": 15
+     },
+     "visible": true,
+     "opacity": 1,
+     "text": {
+      "string": "245K subscribed",
+      "runs": [
+       {
+        "text": "245K subscribed",
+        "font": "Muli-Regular",
+        "size": 12,
+        "color": "#c2c2c2",
+        "lineHeight": null,
+        "letterSpacing": null
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "class": "text",
+   "name": "Margaret Phelps",
+   "frame": {
+    "x": 63,
+    "y": 14,
+    "width": 126,
+    "height": 20
+   },
+   "visible": true,
+   "opacity": 1,
+   "text": {
+    "string": "Margaret Phelps",
+    "runs": [
+     {
+      "text": "Margaret Phelps",
+      "font": "Muli-Bold",
+      "size": 16,
+      "color": "#19202c",
+      "lineHeight": null,
+      "letterSpacing": null
+     }
+    ]
+   }
+  },
+  {
+   "class": "group",
+   "name": "Button",
+   "frame": {
+    "x": 16,
+    "y": 260.9999999999999,
+    "width": 120,
+    "height": 34
+   },
+   "visible": true,
+   "opacity": 1,
+   "children": [
+    {
+     "class": "rectangle",
+     "name": "Rectangle",
+     "frame": {
+      "x": 0,
+      "y": 0,
+      "width": 120,
+      "height": 34
+     },
+     "visible": true,
+     "opacity": 1,
+     "radius": 20,
+     "fills": [
+      {
+       "type": "solid",
+       "color": "#ff0000"
+      }
+     ]
+    },
+    {
+     "class": "text",
+     "name": "Subscribe 2.3m",
+     "frame": {
+      "x": 17,
+      "y": 10,
+      "width": 86,
+      "height": 15
+     },
+     "visible": true,
+     "opacity": 1,
+     "text": {
+      "string": "Subscribe 2.3m",
+      "runs": [
+       {
+        "text": "Subscribe 2.3m",
+        "font": "Muli-Regular",
+        "size": 12,
+        "color": "#ffffff",
+        "lineHeight": null,
+        "letterSpacing": null
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "class": "group",
+   "name": "Menu",
+   "frame": {
+    "x": 13,
+    "y": 324.9999999999999,
+    "width": 272,
+    "height": 24
+   },
+   "visible": true,
+   "opacity": 1,
+   "children": [
+    {
+     "class": "text",
+     "name": "Home",
+     "frame": {
+      "x": 3,
+      "y": 1.13686837721616e-13,
+      "width": 40,
+      "height": 18
+     },
+     "visible": true,
+     "opacity": 1,
+     "text": {
+      "string": "Home",
+      "runs": [
+       {
+        "text": "Home",
+        "font": "Muli-Bold",
+        "size": 14,
+        "color": "#ff0000",
+        "lineHeight": null,
+        "letterSpacing": 0
+       }
+      ]
+     }
+    },
+    {
+     "class": "text",
+     "name": "Videos",
+     "frame": {
+      "x": 83,
+      "y": 0,
+      "width": 45,
+      "height": 18
+     },
+     "visible": true,
+     "opacity": 1,
+     "text": {
+      "string": "Videos",
+      "runs": [
+       {
+        "text": "Videos",
+        "font": "Muli-Regular",
+        "size": 14,
+        "color": "#000000",
+        "lineHeight": null,
+        "letterSpacing": 0
+       }
+      ]
+     }
+    },
+    {
+     "class": "text",
+     "name": "Playlists",
+     "frame": {
+      "x": 168,
+      "y": 0,
+      "width": 54,
+      "height": 18
+     },
+     "visible": true,
+     "opacity": 1,
+     "text": {
+      "string": "Playlists",
+      "runs": [
+       {
+        "text": "Playlists",
+        "font": "Muli-Regular",
+        "size": 14,
+        "color": "#000000",
+        "lineHeight": null,
+        "letterSpacing": 0
+       }
+      ]
+     }
+    },
+    {
+     "class": "shapePath",
+     "name": "Right Arrow",
+     "frame": {
+      "x": 262,
+      "y": 7.000000000000114,
+      "width": 10,
+      "height": 7
+     },
+     "visible": true,
+     "opacity": 1,
+     "fills": [
+      {
+       "type": "solid",
+       "color": "#000000"
+      }
+     ]
+    },
+    {
+     "class": "rectangle",
+     "name": "Rectangle",
+     "frame": {
+      "x": 0,
+      "y": 22,
+      "width": 50,
+      "height": 2
+     },
+     "visible": true,
+     "opacity": 1,
+     "radius": 3,
+     "fills": [
+      {
+       "type": "solid",
+       "color": "#ff0000"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "group",
+   "name": "Videos",
+   "frame": {
+    "x": 16,
+    "y": 364.9999999999999,
+    "width": 288,
+    "height": 658.0000000000001
+   },
+   "visible": true,
+   "opacity": 1,
+   "children": [
+    {
+     "class": "group",
+     "name": "Video",
+     "frame": {
+      "x": 0,
+      "y": 0,
+      "width": 288,
+      "height": 198
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "rectangle",
+       "name": "Cover",
+       "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 288,
+        "height": 150
+       },
+       "visible": true,
+       "opacity": 1,
+       "radius": 14,
+       "fills": [
+        {
+         "type": "image",
+         "ref": "images/841d65dde6fd7c7c5fda017c3ed2bc1be8706870.png"
+        }
+       ]
+      },
+      {
+       "class": "group",
+       "name": "Time",
+       "frame": {
+        "x": 231,
+        "y": 116,
+        "width": 47,
+        "height": 24
+       },
+       "visible": true,
+       "opacity": 1,
+       "children": [
+        {
+         "class": "rectangle",
+         "name": "Rectangle",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 47,
+          "height": 24
+         },
+         "visible": true,
+         "opacity": 1,
+         "radius": 12,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        },
+        {
+         "class": "text",
+         "name": "7:36",
+         "frame": {
+          "x": 8,
+          "y": 3,
+          "width": 29,
+          "height": 18
+         },
+         "visible": true,
+         "opacity": 1,
+         "text": {
+          "string": "7:36",
+          "runs": [
+           {
+            "text": "7:36",
+            "font": "Muli-Regular",
+            "size": 14,
+            "color": "#ffffff",
+            "lineHeight": null,
+            "letterSpacing": null
+           }
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "class": "text",
+       "name": "240k views \u00b7 4 month",
+       "frame": {
+        "x": 0,
+        "y": 182,
+        "width": 168,
+        "height": 16
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "240k views  \u00b7  4 months ago",
+        "runs": [
+         {
+          "text": "240k views  \u00b7  4 months ago",
+          "font": "Muli-Regular",
+          "size": 13,
+          "color": "#c2c2c2",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "text",
+       "name": "Food & Drink",
+       "frame": {
+        "x": 210,
+        "y": 182,
+        "width": 78,
+        "height": 16
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Food & Drink",
+        "runs": [
+         {
+          "text": "Food & Drink",
+          "font": "Muli-Regular",
+          "size": 13,
+          "color": "#c2c2c2",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "text",
+       "name": "Astronomy Or Astrolo",
+       "frame": {
+        "x": 0,
+        "y": 158,
+        "width": 186,
+        "height": 20
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Astronomy Or Astrology",
+        "runs": [
+         {
+          "text": "Astronomy Or Astrology",
+          "font": "Muli-Bold",
+          "size": 16,
+          "color": "#19202c",
+          "lineHeight": null,
+          "letterSpacing": 0
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "class": "group",
+     "name": "Video",
+     "frame": {
+      "x": 0,
+      "y": 228.0000000000001,
+      "width": 288,
+      "height": 200
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "rectangle",
+       "name": "Cover",
+       "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 288,
+        "height": 150
+       },
+       "visible": true,
+       "opacity": 1,
+       "radius": 14,
+       "fills": [
+        {
+         "type": "image",
+         "ref": "images/4aaaf7ef853dba008d4324b93e0f5b4630916c83.png"
+        }
+       ]
+      },
+      {
+       "class": "group",
+       "name": "Time",
+       "frame": {
+        "x": 231,
+        "y": 116,
+        "width": 47,
+        "height": 24
+       },
+       "visible": true,
+       "opacity": 1,
+       "children": [
+        {
+         "class": "rectangle",
+         "name": "Rectangle",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 47,
+          "height": 24
+         },
+         "visible": true,
+         "opacity": 1,
+         "radius": 12,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        },
+        {
+         "class": "text",
+         "name": "2:19",
+         "frame": {
+          "x": 8,
+          "y": 3,
+          "width": 29,
+          "height": 18
+         },
+         "visible": true,
+         "opacity": 1,
+         "text": {
+          "string": "2:19",
+          "runs": [
+           {
+            "text": "2:19",
+            "font": "Muli-Regular",
+            "size": 14,
+            "color": "#ffffff",
+            "lineHeight": null,
+            "letterSpacing": null
+           }
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "class": "text",
+       "name": "13k views \u00b7 15 days",
+       "frame": {
+        "x": 0,
+        "y": 184,
+        "width": 152,
+        "height": 16
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "13k views  \u00b7  15 days ago",
+        "runs": [
+         {
+          "text": "13k views  \u00b7  15 days ago",
+          "font": "Muli-Regular",
+          "size": 13,
+          "color": "#c2c2c2",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "text",
+       "name": "Food & Drink",
+       "frame": {
+        "x": 210,
+        "y": 184,
+        "width": 78,
+        "height": 16
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Food & Drink",
+        "runs": [
+         {
+          "text": "Food & Drink",
+          "font": "Muli-Regular",
+          "size": 13,
+          "color": "#c2c2c2",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "text",
+       "name": "Advertising Outdoors",
+       "frame": {
+        "x": 0,
+        "y": 158,
+        "width": 164,
+        "height": 20
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Advertising Outdoors",
+        "runs": [
+         {
+          "text": "Advertising Outdoors",
+          "font": "Muli-Bold",
+          "size": 16,
+          "color": "#19202c",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "class": "group",
+     "name": "Video",
+     "frame": {
+      "x": 0,
+      "y": 458.0000000000001,
+      "width": 288,
+      "height": 200
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "rectangle",
+       "name": "Cover",
+       "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 288,
+        "height": 150
+       },
+       "visible": true,
+       "opacity": 1,
+       "radius": 14,
+       "fills": [
+        {
+         "type": "image",
+         "ref": "images/4f3ddc157ae6748b9caea5b526dec2decbe538c2.png"
+        }
+       ]
+      },
+      {
+       "class": "group",
+       "name": "Time",
+       "frame": {
+        "x": 231,
+        "y": 116,
+        "width": 47,
+        "height": 24
+       },
+       "visible": true,
+       "opacity": 1,
+       "children": [
+        {
+         "class": "rectangle",
+         "name": "Rectangle",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 47,
+          "height": 24
+         },
+         "visible": true,
+         "opacity": 1,
+         "radius": 12,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        },
+        {
+         "class": "text",
+         "name": "9:05",
+         "frame": {
+          "x": 8,
+          "y": 3,
+          "width": 29,
+          "height": 18
+         },
+         "visible": true,
+         "opacity": 1,
+         "text": {
+          "string": "9:05",
+          "runs": [
+           {
+            "text": "9:05",
+            "font": "Muli-Regular",
+            "size": 14,
+            "color": "#ffffff",
+            "lineHeight": null,
+            "letterSpacing": null
+           }
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "class": "text",
+       "name": "1k views \u00b7 11 months",
+       "frame": {
+        "x": 0,
+        "y": 184,
+        "width": 160,
+        "height": 16
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "1k views  \u00b7  11 months ago",
+        "runs": [
+         {
+          "text": "1k views  \u00b7  11 months ago",
+          "font": "Muli-Regular",
+          "size": 13,
+          "color": "#c2c2c2",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "text",
+       "name": "Food & Drink",
+       "frame": {
+        "x": 210,
+        "y": 184,
+        "width": 78,
+        "height": 16
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Food & Drink",
+        "runs": [
+         {
+          "text": "Food & Drink",
+          "font": "Muli-Regular",
+          "size": 13,
+          "color": "#c2c2c2",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "text",
+       "name": "Radio Astronomy",
+       "frame": {
+        "x": 0,
+        "y": 160,
+        "width": 133,
+        "height": 20
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Radio Astronomy",
+        "runs": [
+         {
+          "text": "Radio Astronomy",
+          "font": "Muli-Bold",
+          "size": 16,
+          "color": "#19202c",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "group",
+   "name": "Navigation",
+   "frame": {
+    "x": 0,
+    "y": 963,
+    "width": 320,
+    "height": 61
+   },
+   "visible": true,
+   "opacity": 1,
+   "children": [
+    {
+     "class": "rectangle",
+     "name": "Rectangle",
+     "frame": {
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 61
+     },
+     "visible": true,
+     "opacity": 1,
+     "fills": [
+      {
+       "type": "solid",
+       "color": "#ffffff"
+      }
+     ]
+    },
+    {
+     "class": "rectangle",
+     "name": "Rectangle",
+     "frame": {
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 1
+     },
+     "visible": true,
+     "opacity": 1,
+     "fills": [
+      {
+       "type": "solid",
+       "color": "#f1f1f1"
+      }
+     ]
+    },
+    {
+     "class": "group",
+     "name": "Home",
+     "frame": {
+      "x": 24,
+      "y": 13,
+      "width": 28,
+      "height": 37
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "text",
+       "name": "Home",
+       "frame": {
+        "x": 0,
+        "y": 24,
+        "width": 28,
+        "height": 13
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Home",
+        "runs": [
+         {
+          "text": "Home",
+          "font": "Muli-Regular",
+          "size": 10,
+          "color": "#898989",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "shapeGroup",
+       "name": "Combined-Shape",
+       "frame": {
+        "x": 4.000000000000005,
+        "y": 0,
+        "width": 19.99999998977272,
+        "height": 19
+       },
+       "visible": true,
+       "opacity": 1,
+       "fills": [
+        {
+         "type": "solid",
+         "color": "#000000"
+        }
+       ],
+       "children": [
+        {
+         "class": "shapePath",
+         "name": "Combined-Shape-path",
+         "frame": {
+          "x": 3.636296982294079,
+          "y": 2.19166132875,
+          "width": 12.72733938247864,
+          "height": 15.00281617238095
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        },
+        {
+         "class": "shapePath",
+         "name": "Combined-Shape-path",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 19.99999998977272,
+          "height": 19.00000000113096
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        },
+        {
+         "class": "shapePath",
+         "name": "Combined-Shape-path",
+         "frame": {
+          "x": 8.181818182954542,
+          "y": 12.66525849636905,
+          "width": 3.636363636363635,
+          "height": 4.52705078809524
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "class": "group",
+     "name": "Trending",
+     "frame": {
+      "x": 98,
+      "y": 11.99999999999995,
+      "width": 41,
+      "height": 38.00000000000005
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "text",
+       "name": "Trending",
+       "frame": {
+        "x": 0,
+        "y": 25,
+        "width": 41,
+        "height": 13
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Trending",
+        "runs": [
+         {
+          "text": "Trending",
+          "font": "Muli-Regular",
+          "size": 10,
+          "color": "#898989",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "shapeGroup",
+       "name": "Path-957-Copy",
+       "frame": {
+        "x": 13,
+        "y": -5.151434834260726e-14,
+        "width": 16,
+        "height": 20.52678830370097
+       },
+       "visible": true,
+       "opacity": 1,
+       "fills": [
+        {
+         "type": "solid",
+         "color": "#000000"
+        }
+       ],
+       "children": [
+        {
+         "class": "shapePath",
+         "name": "Path-957-Copy-path",
+         "frame": {
+          "x": 0,
+          "y": -4.440892098500626e-16,
+          "width": 16,
+          "height": 20.52678830370097
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        },
+        {
+         "class": "shapePath",
+         "name": "Path-957-Copy-path",
+         "frame": {
+          "x": 2,
+          "y": 3.183071464676581,
+          "width": 12,
+          "height": 15.29493635121952
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "class": "group",
+     "name": "Subscriptions",
+     "frame": {
+      "x": 168,
+      "y": 14,
+      "width": 63,
+      "height": 36
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "text",
+       "name": "Subscriptions",
+       "frame": {
+        "x": 0,
+        "y": 23,
+        "width": 63,
+        "height": 13
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Subscriptions",
+        "runs": [
+         {
+          "text": "Subscriptions",
+          "font": "Muli-Regular",
+          "size": 10,
+          "color": "#898989",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "shapeGroup",
+       "name": "Combined-Shape",
+       "frame": {
+        "x": 22.99999999999996,
+        "y": 0,
+        "width": 17.81120761491645,
+        "height": 18
+       },
+       "visible": true,
+       "opacity": 1,
+       "fills": [
+        {
+         "type": "solid",
+         "color": "#000000"
+        }
+       ],
+       "children": [
+        {
+         "class": "shapePath",
+         "name": "Combined-Shape-path",
+         "frame": {
+          "x": 2.220446049250313e-16,
+          "y": 6,
+          "width": 17.81120761491645,
+          "height": 12
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        },
+        {
+         "class": "shapePath",
+         "name": "Combined-Shape-path",
+         "frame": {
+          "x": 2.011008798568882,
+          "y": 8.00421135,
+          "width": 13.7888134,
+          "height": 7.99578865
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        },
+        {
+         "class": "shapePath",
+         "name": "Combined-Shape-path",
+         "frame": {
+          "x": 3.905600148568882,
+          "y": 0,
+          "width": 10,
+          "height": 2
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        },
+        {
+         "class": "shapePath",
+         "name": "Combined-Shape-path",
+         "frame": {
+          "x": 1.905600123568882,
+          "y": 3,
+          "width": 14.000000025,
+          "height": 2
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "class": "group",
+     "name": "Library",
+     "frame": {
+      "x": 265,
+      "y": 15,
+      "width": 33,
+      "height": 35
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "text",
+       "name": "Library",
+       "frame": {
+        "x": 0,
+        "y": 22,
+        "width": 33,
+        "height": 13
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Library",
+        "runs": [
+         {
+          "text": "Library",
+          "font": "Muli-Regular",
+          "size": 10,
+          "color": "#898989",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "shapeGroup",
+       "name": "Combined-Shape",
+       "frame": {
+        "x": 7,
+        "y": 0,
+        "width": 20,
+        "height": 16
+       },
+       "visible": true,
+       "opacity": 1,
+       "fills": [
+        {
+         "type": "solid",
+         "color": "#000000"
+        }
+       ],
+       "children": [
+        {
+         "class": "shapePath",
+         "name": "Combined-Shape-path",
+         "frame": {
+          "x": 1.813769972727272,
+          "y": 1.777777777777778,
+          "width": 16.36804820909091,
+          "height": 12.44880951111111
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        },
+        {
+         "class": "shapePath",
+         "name": "Combined-Shape-path",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 20,
+          "height": 16
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

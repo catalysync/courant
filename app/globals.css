@@ -1,84 +1,160 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+@import "fumadocs-ui/css/neutral.css";
+@import "fumadocs-ui/css/preset.css";
 
-@layer base {
-  :root {
-    --background: 0 0% 100%;
-    --foreground: 0 0% 3.9%;
-    --card: 0 0% 100%;
-    --card-foreground: 0 0% 3.9%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 0 0% 3.9%;
-    --primary: 217.2 91.2% 59.8%;
-    --primary-foreground: 0 0% 98%;
-    --secondary: 0 0% 96.1%;
-    --secondary-foreground: 0 0% 9%;
-    --muted: 0 0% 96.1%;
-    --muted-foreground: 0 0% 45.1%;
-    --accent: 0 0% 96.1%;
-    --accent-foreground: 0 0% 9%;
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 0 0% 98%;
-    --border: 0 0% 89.8%;
-    --input: 0 0% 89.8%;
-    --ring: 217.2 91.2% 59.8%;
-    --chart-1: 217 91% 60%;
-    --chart-2: 173 58% 39%;
-    --chart-3: 197 37% 24%;
-    --chart-4: 43 74% 66%;
-    --chart-5: 27 87% 67%;
-    --radius: 0.5rem;
-    --sidebar-background: 0 0% 98%;
-    --sidebar-foreground: 240 5.3% 26.1%;
-    --sidebar-primary: 217.2 91.2% 59.8%;
-    --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 240 4.8% 95.9%;
-    --sidebar-accent-foreground: 240 5.9% 10%;
-    --sidebar-border: 220 13% 91%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
-  }
-  .dark {
-    --background: 0 0% 7%;
-    --foreground: 0 0% 98%;
-    --card: 0 0% 10%;
-    --card-foreground: 0 0% 98%;
-    --popover: 0 0% 10%;
-    --popover-foreground: 0 0% 98%;
-    --primary: 217.2 91.2% 59.8%;
-    --primary-foreground: 0 0% 100%;
-    --secondary: 0 0% 14.9%;
-    --secondary-foreground: 0 0% 98%;
-    --muted: 0 0% 14.9%;
-    --muted-foreground: 0 0% 63.9%;
-    --accent: 0 0% 14.9%;
-    --accent-foreground: 0 0% 98%;
-    --destructive: 0 62.8% 45%;
-    --destructive-foreground: 0 0% 98%;
-    --border: 0 0% 16%;
-    --input: 0 0% 16%;
-    --ring: 217.2 91.2% 59.8%;
-    --chart-1: 217 91% 60%;
-    --chart-2: 160 60% 45%;
-    --chart-3: 30 80% 55%;
-    --chart-4: 280 65% 60%;
-    --chart-5: 340 75% 55%;
-    --sidebar-background: 0 0% 9%;
-    --sidebar-foreground: 240 4.8% 95.9%;
-    --sidebar-primary: 217.2 91.2% 59.8%;
-    --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 0 0% 13%;
-    --sidebar-accent-foreground: 240 4.8% 95.9%;
-    --sidebar-border: 0 0% 13%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
-  }
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Courant design tokens — pinned contract from design-spec/REBUILD-PLAN.md.
+ * Light theme is the default (:root), dark theme via the `.dark` class
+ * (compatible with next-themes attribute="class").
+ *
+ * Palette (exact hex from the artboards):
+ *   Dark : bg #17171e · surface #1f2022 · elevated #282828
+ *          fg #ffffff · muted-fg #c2c2c2 · brand #ff0000
+ *   White: bg #ffffff · surface #f1f1f1 · elevated #ebebeb
+ *          fg #19202c · muted-fg #898989 · brand #ff0000
+ *   Shared: overlay rgba(0,0,0,.15) · info #2196f3
+ *
+ * Radii (exact): cards 12/14 · pills 20/22 · small 3/4/5
+ * Type scale (exact): 10, 12, 13, 14, 16, 18, 20, 22, 26, 36
+ * Font: Muli (Google Fonts name: "Mulish") — exported from
+ *   modules/home/ui/layouts/font.ts and wired through --font-mulish.
+ */
+
+:root {
+  /* Fallback until next/font wiring applies the real Mulish variable. */
+  --font-mulish: "Mulish";
+
+  /* Light theme (White artboards) */
+  --background: #ffffff;
+  --foreground: #19202c;
+  --card: #f1f1f1;
+  --card-foreground: #19202c;
+  --popover: #f1f1f1;
+  --popover-foreground: #19202c;
+  --primary: #ff0000;
+  --primary-foreground: #ffffff;
+  --secondary: #ebebeb;
+  --secondary-foreground: #19202c;
+  --muted: #ebebeb;
+  --muted-foreground: #898989;
+  --accent: #ebebeb;
+  --accent-foreground: #19202c;
+  --destructive: #ff0000;
+  --destructive-foreground: #ffffff;
+  --border: #ebebeb;
+  --input: #d8d8d8;
+  --ring: #ff0000;
+  --chart-1: #898989;
+  --chart-2: #898989;
+  --chart-3: #898989;
+  --chart-4: #898989;
+  --chart-5: #ff0000;
+  --sidebar-background: #ffffff;
+  --sidebar-foreground: #19202c;
+  --sidebar-primary: #ff0000;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ebebeb;
+  --sidebar-accent-foreground: #19202c;
+  --sidebar-border: #ebebeb;
+  --sidebar-ring: #ff0000;
+}
+
+.dark {
+  /* Dark theme (Dark artboards — artboard backgroundColor #17171e,
+   * verified on all six dark artboards; #000000 is the badge/scrim fill) */
+  --background: #17171e;
+  --foreground: #ffffff;
+  --card: #1f2022;
+  --card-foreground: #ffffff;
+  --popover: #282828;
+  --popover-foreground: #ffffff;
+  --primary: #ff0000;
+  --primary-foreground: #ffffff;
+  --secondary: #282828;
+  --secondary-foreground: #ffffff;
+  --muted: #282828;
+  --muted-foreground: #c2c2c2;
+  --accent: #282828;
+  --accent-foreground: #ffffff;
+  --destructive: #ff0000;
+  --destructive-foreground: #ffffff;
+  --border: #282828;
+  --input: #3d3d3d;
+  --ring: #ff0000;
+  --chart-1: #c2c2c2;
+  --chart-2: #c2c2c2;
+  --chart-3: #c2c2c2;
+  --chart-4: #c2c2c2;
+  --chart-5: #ff0000;
+  --sidebar-background: #17171e;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #ff0000;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #282828;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #282828;
+  --sidebar-ring: #ff0000;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar-background);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  /* Mulish (design "Muli") with graceful fallback before layout wiring. */
+  --font-sans: var(--font-mulish), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Radii are theme-independent — static theme values (not inline).
+ * rounded-xs 3 · rounded-sm 5 · rounded-md 4 · rounded-lg 12 (cards)
+ * rounded-xl 14 (cards) · rounded-2xl 20 (pills) · rounded-3xl 22 (pills) */
+@theme {
+  --radius-xs: 3px;
+  --radius-sm: 5px;
+  --radius-md: 4px;
+  --radius-lg: 12px;
+  --radius-xl: 14px;
+  --radius-2xl: 20px;
+  --radius-3xl: 22px;
 }
 
 @layer base {
   * {
-    @apply border-border;
+    @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground antialiased;
+    font-family: var(--font-mulish), ui-sans-serif, system-ui, sans-serif;
   }
 }

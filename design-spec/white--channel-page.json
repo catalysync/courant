@@ -1,0 +1,4756 @@
+{
+ "class": "artboard",
+ "name": "Channel Page ",
+ "frame": {
+  "x": -256,
+  "y": -257,
+  "width": 1920,
+  "height": 1200
+ },
+ "visible": true,
+ "opacity": 1,
+ "fills": [
+  {
+   "type": "solid",
+   "color": "#ffffff"
+  }
+ ],
+ "children": [
+  {
+   "class": "group",
+   "name": "Margaret Phelps videos",
+   "frame": {
+    "x": 255,
+    "y": 897,
+    "width": 1700,
+    "height": 263
+   },
+   "visible": true,
+   "opacity": 1,
+   "children": [
+    {
+     "class": "group",
+     "name": "Video",
+     "frame": {
+      "x": 0,
+      "y": 63,
+      "width": 250,
+      "height": 200
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "rectangle",
+       "name": "Cover",
+       "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 250,
+        "height": 150
+       },
+       "visible": true,
+       "opacity": 1,
+       "radius": 14,
+       "fills": [
+        {
+         "type": "image",
+         "ref": "images/841d65dde6fd7c7c5fda017c3ed2bc1be8706870.png"
+        }
+       ]
+      },
+      {
+       "class": "group",
+       "name": "Time",
+       "frame": {
+        "x": 193,
+        "y": 116,
+        "width": 47,
+        "height": 24
+       },
+       "visible": true,
+       "opacity": 1,
+       "children": [
+        {
+         "class": "rectangle",
+         "name": "Rectangle",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 47,
+          "height": 24
+         },
+         "visible": true,
+         "opacity": 1,
+         "radius": 12,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        },
+        {
+         "class": "text",
+         "name": "7:36",
+         "frame": {
+          "x": 8,
+          "y": 3,
+          "width": 29,
+          "height": 18
+         },
+         "visible": true,
+         "opacity": 1,
+         "text": {
+          "string": "7:36",
+          "runs": [
+           {
+            "text": "7:36",
+            "font": "Muli-Regular",
+            "size": 14,
+            "color": "#ffffff",
+            "lineHeight": null,
+            "letterSpacing": null
+           }
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "class": "text",
+       "name": "240k views \u00b7 4 month",
+       "frame": {
+        "x": 0,
+        "y": 184,
+        "width": 168,
+        "height": 16
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "240k views  \u00b7  4 months ago",
+        "runs": [
+         {
+          "text": "240k views  \u00b7  4 months ago",
+          "font": "Muli-Regular",
+          "size": 13,
+          "color": "#c2c2c2",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "text",
+       "name": "Food & Drink",
+       "frame": {
+        "x": 172,
+        "y": 184,
+        "width": 78,
+        "height": 16
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Food & Drink",
+        "runs": [
+         {
+          "text": "Food & Drink",
+          "font": "Muli-Regular",
+          "size": 13,
+          "color": "#c2c2c2",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "text",
+       "name": "Astronomy Or Astrolo",
+       "frame": {
+        "x": 0,
+        "y": 160,
+        "width": 186,
+        "height": 20
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Astronomy Or Astrology",
+        "runs": [
+         {
+          "text": "Astronomy Or Astrology",
+          "font": "Muli-Bold",
+          "size": 16,
+          "color": "#19202c",
+          "lineHeight": null,
+          "letterSpacing": 0
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "class": "group",
+     "name": "Video",
+     "frame": {
+      "x": 290,
+      "y": 63,
+      "width": 250,
+      "height": 200
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "rectangle",
+       "name": "Cover",
+       "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 250,
+        "height": 150
+       },
+       "visible": true,
+       "opacity": 1,
+       "radius": 14,
+       "fills": [
+        {
+         "type": "image",
+         "ref": "images/4aaaf7ef853dba008d4324b93e0f5b4630916c83.png"
+        }
+       ]
+      },
+      {
+       "class": "group",
+       "name": "Time",
+       "frame": {
+        "x": 193,
+        "y": 116,
+        "width": 47,
+        "height": 24
+       },
+       "visible": true,
+       "opacity": 1,
+       "children": [
+        {
+         "class": "rectangle",
+         "name": "Rectangle",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 47,
+          "height": 24
+         },
+         "visible": true,
+         "opacity": 1,
+         "radius": 12,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        },
+        {
+         "class": "text",
+         "name": "2:19",
+         "frame": {
+          "x": 8,
+          "y": 3,
+          "width": 29,
+          "height": 18
+         },
+         "visible": true,
+         "opacity": 1,
+         "text": {
+          "string": "2:19",
+          "runs": [
+           {
+            "text": "2:19",
+            "font": "Muli-Regular",
+            "size": 14,
+            "color": "#ffffff",
+            "lineHeight": null,
+            "letterSpacing": null
+           }
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "class": "text",
+       "name": "13k views \u00b7 15 days",
+       "frame": {
+        "x": 0,
+        "y": 184,
+        "width": 152,
+        "height": 16
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "13k views  \u00b7  15 days ago",
+        "runs": [
+         {
+          "text": "13k views  \u00b7  15 days ago",
+          "font": "Muli-Regular",
+          "size": 13,
+          "color": "#c2c2c2",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "text",
+       "name": "Food & Drink",
+       "frame": {
+        "x": 172,
+        "y": 184,
+        "width": 78,
+        "height": 16
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Food & Drink",
+        "runs": [
+         {
+          "text": "Food & Drink",
+          "font": "Muli-Regular",
+          "size": 13,
+          "color": "#c2c2c2",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "text",
+       "name": "Advertising Outdoors",
+       "frame": {
+        "x": 0,
+        "y": 158,
+        "width": 164,
+        "height": 20
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Advertising Outdoors",
+        "runs": [
+         {
+          "text": "Advertising Outdoors",
+          "font": "Muli-Bold",
+          "size": 16,
+          "color": "#19202c",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "class": "group",
+     "name": "Video",
+     "frame": {
+      "x": 580,
+      "y": 63,
+      "width": 250,
+      "height": 200
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "rectangle",
+       "name": "Cover",
+       "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 250,
+        "height": 150
+       },
+       "visible": true,
+       "opacity": 1,
+       "radius": 14,
+       "fills": [
+        {
+         "type": "image",
+         "ref": "images/4f3ddc157ae6748b9caea5b526dec2decbe538c2.png"
+        }
+       ]
+      },
+      {
+       "class": "group",
+       "name": "Time",
+       "frame": {
+        "x": 193,
+        "y": 116,
+        "width": 47,
+        "height": 24
+       },
+       "visible": true,
+       "opacity": 1,
+       "children": [
+        {
+         "class": "rectangle",
+         "name": "Rectangle",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 47,
+          "height": 24
+         },
+         "visible": true,
+         "opacity": 1,
+         "radius": 12,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        },
+        {
+         "class": "text",
+         "name": "9:05",
+         "frame": {
+          "x": 8,
+          "y": 3,
+          "width": 29,
+          "height": 18
+         },
+         "visible": true,
+         "opacity": 1,
+         "text": {
+          "string": "9:05",
+          "runs": [
+           {
+            "text": "9:05",
+            "font": "Muli-Regular",
+            "size": 14,
+            "color": "#ffffff",
+            "lineHeight": null,
+            "letterSpacing": null
+           }
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "class": "text",
+       "name": "1k views \u00b7 11 months",
+       "frame": {
+        "x": 0,
+        "y": 184,
+        "width": 160,
+        "height": 16
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "1k views  \u00b7  11 months ago",
+        "runs": [
+         {
+          "text": "1k views  \u00b7  11 months ago",
+          "font": "Muli-Regular",
+          "size": 13,
+          "color": "#c2c2c2",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "text",
+       "name": "Food & Drink",
+       "frame": {
+        "x": 172,
+        "y": 184,
+        "width": 78,
+        "height": 16
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Food & Drink",
+        "runs": [
+         {
+          "text": "Food & Drink",
+          "font": "Muli-Regular",
+          "size": 13,
+          "color": "#c2c2c2",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "text",
+       "name": "Radio Astronomy",
+       "frame": {
+        "x": 0,
+        "y": 160,
+        "width": 133,
+        "height": 20
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Radio Astronomy",
+        "runs": [
+         {
+          "text": "Radio Astronomy",
+          "font": "Muli-Bold",
+          "size": 16,
+          "color": "#19202c",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "class": "group",
+     "name": "Video",
+     "frame": {
+      "x": 870,
+      "y": 63,
+      "width": 250,
+      "height": 200
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "rectangle",
+       "name": "Cover",
+       "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 250,
+        "height": 150
+       },
+       "visible": true,
+       "opacity": 1,
+       "radius": 14,
+       "fills": [
+        {
+         "type": "image",
+         "ref": "images/2c577387c7acf1b791575e8ff2b013070782820c.png"
+        }
+       ]
+      },
+      {
+       "class": "group",
+       "name": "Time",
+       "frame": {
+        "x": 193,
+        "y": 116,
+        "width": 47,
+        "height": 24
+       },
+       "visible": true,
+       "opacity": 1,
+       "children": [
+        {
+         "class": "rectangle",
+         "name": "Rectangle",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 47,
+          "height": 24
+         },
+         "visible": true,
+         "opacity": 1,
+         "radius": 12,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        },
+        {
+         "class": "text",
+         "name": "3:40",
+         "frame": {
+          "x": 8,
+          "y": 3,
+          "width": 29,
+          "height": 18
+         },
+         "visible": true,
+         "opacity": 1,
+         "text": {
+          "string": "3:40",
+          "runs": [
+           {
+            "text": "3:40",
+            "font": "Muli-Regular",
+            "size": 14,
+            "color": "#ffffff",
+            "lineHeight": null,
+            "letterSpacing": null
+           }
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "class": "text",
+       "name": "45k views \u00b7 2 months",
+       "frame": {
+        "x": 0,
+        "y": 184,
+        "width": 160,
+        "height": 16
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "45k views  \u00b7  2 months ago",
+        "runs": [
+         {
+          "text": "45k views  \u00b7  2 months ago",
+          "font": "Muli-Regular",
+          "size": 13,
+          "color": "#c2c2c2",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "text",
+       "name": "Food & Drink",
+       "frame": {
+        "x": 172,
+        "y": 184,
+        "width": 78,
+        "height": 16
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Food & Drink",
+        "runs": [
+         {
+          "text": "Food & Drink",
+          "font": "Muli-Regular",
+          "size": 13,
+          "color": "#c2c2c2",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "text",
+       "name": "A Good Autoresponder",
+       "frame": {
+        "x": 0,
+        "y": 160,
+        "width": 176,
+        "height": 20
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "A Good Autoresponder",
+        "runs": [
+         {
+          "text": "A Good Autoresponder",
+          "font": "Muli-Bold",
+          "size": 16,
+          "color": "#19202c",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "class": "group",
+     "name": "Video",
+     "frame": {
+      "x": 1160,
+      "y": 63,
+      "width": 250,
+      "height": 200
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "rectangle",
+       "name": "Cover",
+       "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 250,
+        "height": 150
+       },
+       "visible": true,
+       "opacity": 1,
+       "radius": 14,
+       "fills": [
+        {
+         "type": "image",
+         "ref": "images/d77a256c335bddbf71e58af02518beaccfd7a9ca.png"
+        }
+       ]
+      },
+      {
+       "class": "group",
+       "name": "Time",
+       "frame": {
+        "x": 193,
+        "y": 116,
+        "width": 47,
+        "height": 24
+       },
+       "visible": true,
+       "opacity": 1,
+       "children": [
+        {
+         "class": "rectangle",
+         "name": "Rectangle",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 47,
+          "height": 24
+         },
+         "visible": true,
+         "opacity": 1,
+         "radius": 12,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        },
+        {
+         "class": "text",
+         "name": "1:56",
+         "frame": {
+          "x": 9,
+          "y": 3,
+          "width": 29,
+          "height": 18
+         },
+         "visible": true,
+         "opacity": 1,
+         "text": {
+          "string": "1:56",
+          "runs": [
+           {
+            "text": "1:56",
+            "font": "Muli-Regular",
+            "size": 14,
+            "color": "#ffffff",
+            "lineHeight": null,
+            "letterSpacing": null
+           }
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "class": "text",
+       "name": "86k views \u00b7 7 days a",
+       "frame": {
+        "x": 0,
+        "y": 184,
+        "width": 144,
+        "height": 16
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "86k views  \u00b7  7 days ago",
+        "runs": [
+         {
+          "text": "86k views  \u00b7  7 days ago",
+          "font": "Muli-Regular",
+          "size": 13,
+          "color": "#c2c2c2",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "text",
+       "name": "Food & Drink",
+       "frame": {
+        "x": 172,
+        "y": 184,
+        "width": 78,
+        "height": 16
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Food & Drink",
+        "runs": [
+         {
+          "text": "Food & Drink",
+          "font": "Muli-Regular",
+          "size": 13,
+          "color": "#c2c2c2",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "text",
+       "name": "Baby Monitor Technol",
+       "frame": {
+        "x": 0,
+        "y": 160,
+        "width": 194,
+        "height": 20
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Baby Monitor Technology",
+        "runs": [
+         {
+          "text": "Baby Monitor Technology",
+          "font": "Muli-Bold",
+          "size": 16,
+          "color": "#19202c",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "class": "group",
+     "name": "Video",
+     "frame": {
+      "x": 1450,
+      "y": 63,
+      "width": 250,
+      "height": 200
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "rectangle",
+       "name": "Cover",
+       "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 250,
+        "height": 150
+       },
+       "visible": true,
+       "opacity": 1,
+       "radius": 14,
+       "fills": [
+        {
+         "type": "image",
+         "ref": "images/03d5905cc2578bda8929573fda1d32063962c50c.png"
+        }
+       ]
+      },
+      {
+       "class": "group",
+       "name": "Time",
+       "frame": {
+        "x": 193,
+        "y": 116,
+        "width": 47,
+        "height": 24
+       },
+       "visible": true,
+       "opacity": 1,
+       "children": [
+        {
+         "class": "rectangle",
+         "name": "Rectangle",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 47,
+          "height": 24
+         },
+         "visible": true,
+         "opacity": 1,
+         "radius": 12,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        },
+        {
+         "class": "text",
+         "name": "4:15",
+         "frame": {
+          "x": 8,
+          "y": 3,
+          "width": 29,
+          "height": 18
+         },
+         "visible": true,
+         "opacity": 1,
+         "text": {
+          "string": "4:15",
+          "runs": [
+           {
+            "text": "4:15",
+            "font": "Muli-Regular",
+            "size": 14,
+            "color": "#ffffff",
+            "lineHeight": null,
+            "letterSpacing": null
+           }
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "class": "text",
+       "name": "123k views \u00b7 4 month",
+       "frame": {
+        "x": 0,
+        "y": 184,
+        "width": 168,
+        "height": 16
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "123k views  \u00b7  4 months ago",
+        "runs": [
+         {
+          "text": "123k views  \u00b7  4 months ago",
+          "font": "Muli-Regular",
+          "size": 13,
+          "color": "#c2c2c2",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "text",
+       "name": "Dollie Blair",
+       "frame": {
+        "x": 185,
+        "y": 184,
+        "width": 65,
+        "height": 16
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Dollie Blair",
+        "runs": [
+         {
+          "text": "Dollie Blair",
+          "font": "Muli-Regular",
+          "size": 13,
+          "color": "#c2c2c2",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "text",
+       "name": "Asteroids",
+       "frame": {
+        "x": 0,
+        "y": 160,
+        "width": 73,
+        "height": 20
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Asteroids",
+        "runs": [
+         {
+          "text": "Asteroids",
+          "font": "Muli-Bold",
+          "size": 16,
+          "color": "#19202c",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "class": "text",
+     "name": "Margaret Phelps vide",
+     "frame": {
+      "x": 5,
+      "y": 0,
+      "width": 292,
+      "height": 33
+     },
+     "visible": true,
+     "opacity": 1,
+     "text": {
+      "string": "Margaret Phelps videos",
+      "runs": [
+       {
+        "text": "Margaret Phelps videos",
+        "font": "Muli-Bold",
+        "size": 26,
+        "color": "#19202c",
+        "lineHeight": null,
+        "letterSpacing": null
+       }
+      ]
+     }
+    },
+    {
+     "class": "group",
+     "name": "Arrows",
+     "frame": {
+      "x": 1450,
+      "y": 5,
+      "width": 66,
+      "height": 28
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "group",
+       "name": "Right",
+       "frame": {
+        "x": 38,
+        "y": 0,
+        "width": 28,
+        "height": 28
+       },
+       "visible": true,
+       "opacity": 1,
+       "children": [
+        {
+         "class": "oval",
+         "name": "Oval",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 28,
+          "height": 28
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        },
+        {
+         "class": "shapePath",
+         "name": "Right Arrow",
+         "frame": {
+          "x": 9.1,
+          "y": 10.5,
+          "width": 11.2,
+          "height": 7
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#ffffff"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "class": "group",
+       "name": "Left",
+       "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 28,
+        "height": 28
+       },
+       "visible": true,
+       "opacity": 1,
+       "children": [
+        {
+         "class": "oval",
+         "name": "Oval",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 28,
+          "height": 28
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        },
+        {
+         "class": "shapePath",
+         "name": "Left Arrow",
+         "frame": {
+          "x": 7.699999999999999,
+          "y": 10.5,
+          "width": 11.2,
+          "height": 7
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#ffffff"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "group",
+   "name": "ui-11",
+   "frame": {
+    "x": 1654,
+    "y": 413,
+    "width": 22,
+    "height": 26
+   },
+   "visible": true,
+   "opacity": 1,
+   "children": [
+    {
+     "class": "shapeGroup",
+     "name": "Combined-Shape",
+     "frame": {
+      "x": 0,
+      "y": 0,
+      "width": 22,
+      "height": 26
+     },
+     "visible": true,
+     "opacity": 1,
+     "fills": [
+      {
+       "type": "solid",
+       "color": "#000000"
+      }
+     ],
+     "children": [
+      {
+       "class": "shapePath",
+       "name": "Combined-Shape-path",
+       "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 22,
+        "height": 26
+       },
+       "visible": true,
+       "opacity": 1,
+       "fills": [
+        {
+         "type": "solid",
+         "color": "#000000"
+        }
+       ]
+      },
+      {
+       "class": "shapePath",
+       "name": "Combined-Shape-path",
+       "frame": {
+        "x": 9.777777777777779,
+        "y": 22.45454545454546,
+        "width": 2.444438577777778,
+        "height": 1.18181818181818
+       },
+       "visible": true,
+       "opacity": 1,
+       "fills": [
+        {
+         "type": "solid",
+         "color": "#000000"
+        }
+       ]
+      },
+      {
+       "class": "shapePath",
+       "name": "Combined-Shape-path",
+       "frame": {
+        "x": 2.444444444444445,
+        "y": 4.727272727272728,
+        "width": 17.11111111111111,
+        "height": 15.36363636363637
+       },
+       "visible": true,
+       "opacity": 1,
+       "fills": [
+        {
+         "type": "solid",
+         "color": "#000000"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "group",
+   "name": "Cover",
+   "frame": {
+    "x": 255,
+    "y": 94,
+    "width": 1595,
+    "height": 280
+   },
+   "visible": true,
+   "opacity": 1,
+   "children": [
+    {
+     "class": "rectangle",
+     "name": "Cover",
+     "frame": {
+      "x": 0,
+      "y": 0,
+      "width": 1595,
+      "height": 280
+     },
+     "visible": true,
+     "opacity": 1,
+     "radius": 14,
+     "fills": [
+      {
+       "type": "image",
+       "ref": "images/aef9f5801bb7c388c6c2fde510888dee663324be.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "group",
+   "name": "Margaret Phelps",
+   "frame": {
+    "x": 255,
+    "y": 404,
+    "width": 299,
+    "height": 80
+   },
+   "visible": true,
+   "opacity": 1,
+   "children": [
+    {
+     "class": "text",
+     "name": "Margaret Phelps",
+     "frame": {
+      "x": 94,
+      "y": 15,
+      "width": 205,
+      "height": 33
+     },
+     "visible": true,
+     "opacity": 1,
+     "text": {
+      "string": "Margaret Phelps",
+      "runs": [
+       {
+        "text": "Margaret Phelps",
+        "font": "Muli-Bold",
+        "size": 26,
+        "color": "#19202c",
+        "lineHeight": null,
+        "letterSpacing": null
+       }
+      ]
+     }
+    },
+    {
+     "class": "text",
+     "name": "245K subscribed",
+     "frame": {
+      "x": 94,
+      "y": 49,
+      "width": 101,
+      "height": 16
+     },
+     "visible": true,
+     "opacity": 1,
+     "text": {
+      "string": "245K subscribed",
+      "runs": [
+       {
+        "text": "245K subscribed",
+        "font": "Muli-Regular",
+        "size": 13,
+        "color": "#c2c2c2",
+        "lineHeight": null,
+        "letterSpacing": null
+       }
+      ]
+     }
+    },
+    {
+     "class": "oval",
+     "name": "Oval",
+     "frame": {
+      "x": 0,
+      "y": 0,
+      "width": 80,
+      "height": 80
+     },
+     "visible": true,
+     "opacity": 1,
+     "fills": [
+      {
+       "type": "image",
+       "ref": "images/62dcae6ea3c338c0fa2ff13dd993d6f943994756.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "group",
+   "name": "Menu",
+   "frame": {
+    "x": 251,
+    "y": 504,
+    "width": 834,
+    "height": 28
+   },
+   "visible": true,
+   "opacity": 1,
+   "children": [
+    {
+     "class": "text",
+     "name": "Home",
+     "frame": {
+      "x": 4,
+      "y": 0,
+      "width": 51,
+      "height": 23
+     },
+     "visible": true,
+     "opacity": 1,
+     "text": {
+      "string": "Home",
+      "runs": [
+       {
+        "text": "Home",
+        "font": "Muli-Bold",
+        "size": 18,
+        "color": "#ff0000",
+        "lineHeight": null,
+        "letterSpacing": 0
+       }
+      ]
+     }
+    },
+    {
+     "class": "text",
+     "name": "Videos",
+     "frame": {
+      "x": 124,
+      "y": 0,
+      "width": 57,
+      "height": 23
+     },
+     "visible": true,
+     "opacity": 1,
+     "text": {
+      "string": "Videos",
+      "runs": [
+       {
+        "text": "Videos",
+        "font": "Muli-Regular",
+        "size": 18,
+        "color": "#000000",
+        "lineHeight": null,
+        "letterSpacing": 0
+       }
+      ]
+     }
+    },
+    {
+     "class": "text",
+     "name": "Playlists",
+     "frame": {
+      "x": 250,
+      "y": 0,
+      "width": 70,
+      "height": 23
+     },
+     "visible": true,
+     "opacity": 1,
+     "text": {
+      "string": "Playlists",
+      "runs": [
+       {
+        "text": "Playlists",
+        "font": "Muli-Regular",
+        "size": 18,
+        "color": "#000000",
+        "lineHeight": null,
+        "letterSpacing": 0
+       }
+      ]
+     }
+    },
+    {
+     "class": "text",
+     "name": "Channels",
+     "frame": {
+      "x": 390,
+      "y": 0,
+      "width": 78,
+      "height": 23
+     },
+     "visible": true,
+     "opacity": 1,
+     "text": {
+      "string": "Channels",
+      "runs": [
+       {
+        "text": "Channels",
+        "font": "Muli-Regular",
+        "size": 18,
+        "color": "#000000",
+        "lineHeight": null,
+        "letterSpacing": 0
+       }
+      ]
+     }
+    },
+    {
+     "class": "text",
+     "name": "Discussion",
+     "frame": {
+      "x": 537,
+      "y": 0,
+      "width": 89,
+      "height": 23
+     },
+     "visible": true,
+     "opacity": 1,
+     "text": {
+      "string": "Discussion",
+      "runs": [
+       {
+        "text": "Discussion",
+        "font": "Muli-Regular",
+        "size": 18,
+        "color": "#000000",
+        "lineHeight": null,
+        "letterSpacing": 0
+       }
+      ]
+     }
+    },
+    {
+     "class": "text",
+     "name": "About",
+     "frame": {
+      "x": 695,
+      "y": 0,
+      "width": 51,
+      "height": 23
+     },
+     "visible": true,
+     "opacity": 1,
+     "text": {
+      "string": "About",
+      "runs": [
+       {
+        "text": "About",
+        "font": "Muli-Regular",
+        "size": 18,
+        "color": "#000000",
+        "lineHeight": null,
+        "letterSpacing": 0
+       }
+      ]
+     }
+    },
+    {
+     "class": "group",
+     "name": "search",
+     "frame": {
+      "x": 815,
+      "y": 2,
+      "width": 19,
+      "height": 19
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "shapeGroup",
+       "name": "Shape",
+       "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 18.20531440875997,
+        "height": 18.20533184033923
+       },
+       "visible": true,
+       "opacity": 1,
+       "fills": [
+        {
+         "type": "solid",
+         "color": "#000000"
+        }
+       ],
+       "children": [
+        {
+         "class": "shapePath",
+         "name": "Path",
+         "frame": {
+          "x": 2.000520402286295,
+          "y": 2.000520312879326,
+          "width": 12,
+          "height": 12
+         },
+         "visible": true,
+         "opacity": 1
+        },
+        {
+         "class": "shapePath",
+         "name": "Path",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 18.20531440875997,
+          "height": 18.20533184033923
+         },
+         "visible": true,
+         "opacity": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "class": "rectangle",
+     "name": "Rectangle",
+     "frame": {
+      "x": 0,
+      "y": 26,
+      "width": 60,
+      "height": 2
+     },
+     "visible": true,
+     "opacity": 1,
+     "radius": 3,
+     "fills": [
+      {
+       "type": "solid",
+       "color": "#ff0000"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "group",
+   "name": "Video",
+   "frame": {
+    "x": 255,
+    "y": 586,
+    "width": 1120,
+    "height": 250
+   },
+   "visible": true,
+   "opacity": 1,
+   "children": [
+    {
+     "class": "group",
+     "name": "Video",
+     "frame": {
+      "x": 0,
+      "y": 0,
+      "width": 540,
+      "height": 250
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "rectangle",
+       "name": "Cover",
+       "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 540,
+        "height": 250
+       },
+       "visible": true,
+       "opacity": 1,
+       "radius": 14,
+       "fills": [
+        {
+         "type": "image",
+         "ref": "images/3352697b8afda083e117c8519ce56ea9c46c5a7d.png"
+        }
+       ]
+      },
+      {
+       "class": "group",
+       "name": "Time",
+       "frame": {
+        "x": 483,
+        "y": 216,
+        "width": 47,
+        "height": 24
+       },
+       "visible": true,
+       "opacity": 1,
+       "children": [
+        {
+         "class": "rectangle",
+         "name": "Rectangle",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 47,
+          "height": 24
+         },
+         "visible": true,
+         "opacity": 1,
+         "radius": 12,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        },
+        {
+         "class": "text",
+         "name": "7:36",
+         "frame": {
+          "x": 8,
+          "y": 3,
+          "width": 29,
+          "height": 18
+         },
+         "visible": true,
+         "opacity": 1,
+         "text": {
+          "string": "7:36",
+          "runs": [
+           {
+            "text": "7:36",
+            "font": "Muli-Regular",
+            "size": 14,
+            "color": "#ffffff",
+            "lineHeight": null,
+            "letterSpacing": null
+           }
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "class": "text",
+     "name": "title",
+     "frame": {
+      "x": 572,
+      "y": 17,
+      "width": 431,
+      "height": 68
+     },
+     "visible": true,
+     "opacity": 1,
+     "text": {
+      "string": "Choosing The Best Audio Player Software For Your Computer",
+      "runs": [
+       {
+        "text": "Choosing The Best Audio Player Software For Your Computer",
+        "font": "Muli-Bold",
+        "size": 26,
+        "color": "#19202c",
+        "lineHeight": 34,
+        "letterSpacing": null
+       }
+      ]
+     }
+    },
+    {
+     "class": "text",
+     "name": "Text",
+     "frame": {
+      "x": 572,
+      "y": 213,
+      "width": 197,
+      "height": 22
+     },
+     "visible": true,
+     "opacity": 1,
+     "text": {
+      "string": "11k views  \u00b7  6 months ago",
+      "runs": [
+       {
+        "text": "11k views  \u00b7  6 months ago",
+        "font": "Muli-Regular",
+        "size": 16,
+        "color": "#c2c2c2",
+        "lineHeight": 22,
+        "letterSpacing": null
+       }
+      ]
+     }
+    },
+    {
+     "class": "text",
+     "name": "Text",
+     "frame": {
+      "x": 572,
+      "y": 95,
+      "width": 548,
+      "height": 88
+     },
+     "visible": true,
+     "opacity": 1,
+     "text": {
+      "string": "Your cheap internet-based banner advertising will become one of the sought for ads there are. Today, the world of Internet advertising is rapidly evolving beyond banner ads and intrusive pop-ups. Bayles A common medium for advertising on the Internet is the use of banner ads. ",
+      "runs": [
+       {
+        "text": "Your cheap internet-based banner advertising will become one of the sought for ads there are. Today, the world of Internet advertising is rapidly evolving beyond banner ads and intrusive pop-ups. Bayles A common medium for advertising on the Internet is the use of banner ads. ",
+        "font": "Muli-Regular",
+        "size": 16,
+        "color": "#000000",
+        "lineHeight": 22,
+        "letterSpacing": null
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "class": "group",
+   "name": "Button",
+   "frame": {
+    "x": 1696,
+    "y": 404,
+    "width": 154,
+    "height": 40
+   },
+   "visible": true,
+   "opacity": 1,
+   "children": [
+    {
+     "class": "rectangle",
+     "name": "Rectangle",
+     "frame": {
+      "x": 0,
+      "y": 0,
+      "width": 154,
+      "height": 40
+     },
+     "visible": true,
+     "opacity": 1,
+     "radius": 20,
+     "fills": [
+      {
+       "type": "solid",
+       "color": "#ff0000"
+      }
+     ]
+    },
+    {
+     "class": "text",
+     "name": "Subscribe 2.3m",
+     "frame": {
+      "x": 20.5,
+      "y": 10,
+      "width": 114,
+      "height": 20
+     },
+     "visible": true,
+     "opacity": 1,
+     "text": {
+      "string": "Subscribe 2.3m",
+      "runs": [
+       {
+        "text": "Subscribe 2.3m",
+        "font": "Muli-Regular",
+        "size": 16,
+        "color": "#ffffff",
+        "lineHeight": null,
+        "letterSpacing": null
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "class": "group",
+   "name": "Recommended channel",
+   "frame": {
+    "x": 1579,
+    "y": 506,
+    "width": 188,
+    "height": 260
+   },
+   "visible": true,
+   "opacity": 1,
+   "children": [
+    {
+     "class": "text",
+     "name": "Recommended channel",
+     "frame": {
+      "x": 0,
+      "y": 0,
+      "width": 174,
+      "height": 20
+     },
+     "visible": true,
+     "opacity": 1,
+     "text": {
+      "string": "Recommended channel",
+      "runs": [
+       {
+        "text": "Recommended channel",
+        "font": "Muli-Regular",
+        "size": 16,
+        "color": "#c2c2c2",
+        "lineHeight": null,
+        "letterSpacing": null
+       }
+      ]
+     }
+    },
+    {
+     "class": "group",
+     "name": "User",
+     "frame": {
+      "x": 0,
+      "y": 50,
+      "width": 183,
+      "height": 50
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "text",
+       "name": "Flora Benson",
+       "frame": {
+        "x": 70,
+        "y": 14,
+        "width": 113,
+        "height": 23
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Flora Benson",
+        "runs": [
+         {
+          "text": "Flora Benson",
+          "font": "Muli-Bold",
+          "size": 18,
+          "color": "#19202c",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "oval",
+       "name": "Oval",
+       "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 50,
+        "height": 50
+       },
+       "visible": true,
+       "opacity": 1,
+       "fills": [
+        {
+         "type": "image",
+         "ref": "images/c519d2910f58d0ecdcfe7498ef39551f06ee1995.png"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "class": "group",
+     "name": "User",
+     "frame": {
+      "x": 0,
+      "y": 130,
+      "width": 170,
+      "height": 50
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "text",
+       "name": "Violet Cobb",
+       "frame": {
+        "x": 70,
+        "y": 14,
+        "width": 100,
+        "height": 23
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Violet Cobb",
+        "runs": [
+         {
+          "text": "Violet Cobb",
+          "font": "Muli-Bold",
+          "size": 18,
+          "color": "#19202c",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "oval",
+       "name": "Oval",
+       "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 50,
+        "height": 50
+       },
+       "visible": true,
+       "opacity": 1,
+       "fills": [
+        {
+         "type": "image",
+         "ref": "images/0206952e77071ed9d638cb5f77397a4c7878dc19.png"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "class": "group",
+     "name": "User",
+     "frame": {
+      "x": 0,
+      "y": 210,
+      "width": 188,
+      "height": 50
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "text",
+       "name": "Phillip Mullins",
+       "frame": {
+        "x": 70,
+        "y": 14,
+        "width": 118,
+        "height": 23
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Phillip Mullins",
+        "runs": [
+         {
+          "text": "Phillip Mullins",
+          "font": "Muli-Bold",
+          "size": 18,
+          "color": "#19202c",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "oval",
+       "name": "Oval",
+       "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 50,
+        "height": 50
+       },
+       "visible": true,
+       "opacity": 1,
+       "fills": [
+        {
+         "type": "image",
+         "ref": "images/3f5975d0f8b98731ebb577387d3879cd31cdbce6.png"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "symbolInstance",
+   "name": "Logo / Black",
+   "frame": {
+    "x": 80,
+    "y": 30,
+    "width": 116,
+    "height": 25
+   },
+   "visible": true,
+   "opacity": 1,
+   "symbol": "Logo / Black",
+   "masterSize": {
+    "width": 116,
+    "height": 25
+   }
+  },
+  {
+   "class": "group",
+   "name": "Menu",
+   "frame": {
+    "x": 31,
+    "y": 114,
+    "width": 134,
+    "height": 540
+   },
+   "visible": true,
+   "opacity": 1,
+   "children": [
+    {
+     "class": "group",
+     "name": "Favourites",
+     "frame": {
+      "x": 2,
+      "y": 324,
+      "width": 110,
+      "height": 20
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "text",
+       "name": "Favourites",
+       "frame": {
+        "x": 32,
+        "y": 0,
+        "width": 78,
+        "height": 20
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Favourites",
+        "runs": [
+         {
+          "text": "Favourites",
+          "font": "Muli-Regular",
+          "size": 16,
+          "color": "#898989",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "group",
+       "name": "ui-02",
+       "frame": {
+        "x": 0,
+        "y": 1,
+        "width": 19,
+        "height": 18
+       },
+       "visible": true,
+       "opacity": 1,
+       "children": [
+        {
+         "class": "shapeGroup",
+         "name": "Star-7",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 18.69703877247428,
+          "height": 17.83214509298287
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ],
+         "children": [
+          {
+           "class": "shapePath",
+           "name": "Star-7-path",
+           "frame": {
+            "x": 2.468535253712645,
+            "y": 2.525666493187505,
+            "width": 13.75565186902439,
+            "height": 13.0353546
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          },
+          {
+           "class": "shapePath",
+           "name": "Star-7-path",
+           "frame": {
+            "x": 0,
+            "y": 2.220446049250313e-16,
+            "width": 18.69703877247428,
+            "height": 17.83214509298287
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "class": "group",
+     "name": "Liked videos",
+     "frame": {
+      "x": 2,
+      "y": 373,
+      "width": 123,
+      "height": 20
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "text",
+       "name": "Liked videos",
+       "frame": {
+        "x": 32,
+        "y": 0,
+        "width": 91,
+        "height": 20
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Liked videos",
+        "runs": [
+         {
+          "text": "Liked videos",
+          "font": "Muli-Regular",
+          "size": 16,
+          "color": "#898989",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "group",
+       "name": "ui-03",
+       "frame": {
+        "x": 0,
+        "y": 1,
+        "width": 18,
+        "height": 17
+       },
+       "visible": true,
+       "opacity": 1,
+       "children": [
+        {
+         "class": "shapeGroup",
+         "name": "Combined-Shape",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 18,
+          "height": 16.85824481408797
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ],
+         "children": [
+          {
+           "class": "shapePath",
+           "name": "Combined-Shape-path",
+           "frame": {
+            "x": 1.8,
+            "y": 1.837837837837838,
+            "width": 14.4,
+            "height": 12.98734651081081
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          },
+          {
+           "class": "shapePath",
+           "name": "Combined-Shape-path",
+           "frame": {
+            "x": 0,
+            "y": 0,
+            "width": 18,
+            "height": 16.85824481408797
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "class": "group",
+     "name": "Music",
+     "frame": {
+      "x": 2,
+      "y": 422,
+      "width": 75,
+      "height": 20
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "text",
+       "name": "Music",
+       "frame": {
+        "x": 32,
+        "y": 0,
+        "width": 43,
+        "height": 20
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Music",
+        "runs": [
+         {
+          "text": "Music",
+          "font": "Muli-Regular",
+          "size": 16,
+          "color": "#898989",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "group",
+       "name": "ui-80",
+       "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 18,
+        "height": 20
+       },
+       "visible": true,
+       "opacity": 1,
+       "children": [
+        {
+         "class": "shapeGroup",
+         "name": "Combined-Shape",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 18.00020244710186,
+          "height": 20.00020449997401
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ],
+         "children": [
+          {
+           "class": "shapePath",
+           "name": "Combined-Shape-path",
+           "frame": {
+            "x": 6.3,
+            "y": 2.056541331792196,
+            "width": 9.899999999999999,
+            "height": 4.116538531818181
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          },
+          {
+           "class": "shapePath",
+           "name": "Combined-Shape-path",
+           "frame": {
+            "x": 0,
+            "y": 7.632783294297951e-17,
+            "width": 18.00020244710186,
+            "height": 20.00020449997401
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          },
+          {
+           "class": "shapePath",
+           "name": "Combined-Shape-path",
+           "frame": {
+            "x": 13.5,
+            "y": 12.72747722724674,
+            "width": 2.699999999999999,
+            "height": 2.727272727272728
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          },
+          {
+           "class": "shapePath",
+           "name": "Combined-Shape-path",
+           "frame": {
+            "x": 1.8,
+            "y": 15.45474995451947,
+            "width": 2.7,
+            "height": 2.727272727272727
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "class": "group",
+     "name": "Games",
+     "frame": {
+      "x": 0,
+      "y": 471,
+      "width": 86,
+      "height": 20
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "text",
+       "name": "Games",
+       "frame": {
+        "x": 34,
+        "y": 0,
+        "width": 52,
+        "height": 20
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Games",
+        "runs": [
+         {
+          "text": "Games",
+          "font": "Muli-Regular",
+          "size": 16,
+          "color": "#898989",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "group",
+       "name": "tech-02",
+       "frame": {
+        "x": 0,
+        "y": 3,
+        "width": 22,
+        "height": 16
+       },
+       "visible": true,
+       "opacity": 1,
+       "children": [
+        {
+         "class": "shapeGroup",
+         "name": "Combined-Shape",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 21.99965877083333,
+          "height": 15.99998457777778
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ],
+         "children": [
+          {
+           "class": "shapePath",
+           "name": "Combined-Shape-path",
+           "frame": {
+            "x": 0,
+            "y": 0,
+            "width": 21.99965877083333,
+            "height": 15.99998457777778
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          },
+          {
+           "class": "shapePath",
+           "name": "Combined-Shape-path",
+           "frame": {
+            "x": 1.832992117916667,
+            "y": 1.777777777777778,
+            "width": 18.33367454875,
+            "height": 12.44446266666667
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          },
+          {
+           "class": "shapePath",
+           "name": "Combined-Shape-path",
+           "frame": {
+            "x": 14.66649694583333,
+            "y": 4,
+            "width": 1.833333333333332,
+            "height": 1.777777777777778
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          },
+          {
+           "class": "shapePath",
+           "name": "Combined-Shape-path",
+           "frame": {
+            "x": 14.66649694583333,
+            "y": 7.555555555555555,
+            "width": 1.833333333333332,
+            "height": 1.777777777777779
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          },
+          {
+           "class": "shapePath",
+           "name": "Combined-Shape-path",
+           "frame": {
+            "x": 16.49983027916667,
+            "y": 5.777777777777778,
+            "width": 1.833333333333332,
+            "height": 1.777777777777778
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          },
+          {
+           "class": "shapePath",
+           "name": "Combined-Shape-path",
+           "frame": {
+            "x": 12.8331636125,
+            "y": 5.777777777777778,
+            "width": 1.833333333333334,
+            "height": 1.777777777777778
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          },
+          {
+           "class": "shapePath",
+           "name": "Combined-Shape-path",
+           "frame": {
+            "x": 3.666496936666666,
+            "y": 4,
+            "width": 5.500000009166667,
+            "height": 5.333333333333334
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          },
+          {
+           "class": "shapePath",
+           "name": "Combined-Shape-path",
+           "frame": {
+            "x": 5.499830279166666,
+            "y": 5.777777777777778,
+            "width": 1.833333333333333,
+            "height": 1.777777777777778
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "class": "group",
+     "name": "Show more",
+     "frame": {
+      "x": 4,
+      "y": 520,
+      "width": 115,
+      "height": 20
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "text",
+       "name": "Show more",
+       "frame": {
+        "x": 30,
+        "y": 0,
+        "width": 85,
+        "height": 20
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Show more",
+        "runs": [
+         {
+          "text": "Show more",
+          "font": "Muli-Regular",
+          "size": 16,
+          "color": "#898989",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "group",
+       "name": "chevron-down",
+       "frame": {
+        "x": 0,
+        "y": 8,
+        "width": 14,
+        "height": 8
+       },
+       "visible": true,
+       "opacity": 1,
+       "children": [
+        {
+         "class": "shapePath",
+         "name": "Path",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 13.33862598668872,
+          "height": 7.669099447094012
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "class": "group",
+     "name": "Home",
+     "frame": {
+      "x": 1,
+      "y": 0,
+      "width": 78,
+      "height": 20
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "text",
+       "name": "Home",
+       "frame": {
+        "x": 33,
+        "y": 0,
+        "width": 45,
+        "height": 20
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Home",
+        "runs": [
+         {
+          "text": "Home",
+          "font": "Muli-Regular",
+          "size": 16,
+          "color": "#ff0000",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "group",
+       "name": "ui-71",
+       "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 20,
+        "height": 19
+       },
+       "visible": true,
+       "opacity": 1,
+       "children": [
+        {
+         "class": "shapeGroup",
+         "name": "Combined-Shape",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 19.99999998977272,
+          "height": 19
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#ff0000"
+          }
+         ],
+         "children": [
+          {
+           "class": "shapePath",
+           "name": "Combined-Shape-path",
+           "frame": {
+            "x": 3.636296982294079,
+            "y": 2.19166132875,
+            "width": 12.72733938247864,
+            "height": 15.00281617238095
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          },
+          {
+           "class": "shapePath",
+           "name": "Combined-Shape-path",
+           "frame": {
+            "x": 0,
+            "y": 0,
+            "width": 19.99999998977272,
+            "height": 19.00000000113096
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          },
+          {
+           "class": "shapePath",
+           "name": "Combined-Shape-path",
+           "frame": {
+            "x": 8.181818182954542,
+            "y": 12.66525849636905,
+            "width": 3.636363636363635,
+            "height": 4.52705078809524
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "class": "group",
+     "name": "Library",
+     "frame": {
+      "x": 1,
+      "y": 177,
+      "width": 86,
+      "height": 20
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "text",
+       "name": "Library",
+       "frame": {
+        "x": 33,
+        "y": 0,
+        "width": 53,
+        "height": 20
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Library",
+        "runs": [
+         {
+          "text": "Library",
+          "font": "Muli-Regular",
+          "size": 16,
+          "color": "#898989",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "group",
+       "name": "documents-11",
+       "frame": {
+        "x": 0,
+        "y": 2,
+        "width": 20,
+        "height": 16
+       },
+       "visible": true,
+       "opacity": 1,
+       "children": [
+        {
+         "class": "shapeGroup",
+         "name": "Combined-Shape",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 20,
+          "height": 16
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ],
+         "children": [
+          {
+           "class": "shapePath",
+           "name": "Combined-Shape-path",
+           "frame": {
+            "x": 1.813769972727272,
+            "y": 1.777777777777778,
+            "width": 16.36804820909091,
+            "height": 12.44880951111111
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          },
+          {
+           "class": "shapePath",
+           "name": "Combined-Shape-path",
+           "frame": {
+            "x": 0,
+            "y": 0,
+            "width": 20,
+            "height": 16
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "class": "group",
+     "name": "History",
+     "frame": {
+      "x": 1,
+      "y": 226,
+      "width": 87,
+      "height": 20
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "text",
+       "name": "History",
+       "frame": {
+        "x": 33,
+        "y": 0,
+        "width": 54,
+        "height": 20
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "History",
+        "runs": [
+         {
+          "text": "History",
+          "font": "Muli-Regular",
+          "size": 16,
+          "color": "#898989",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "group",
+       "name": "others-07",
+       "frame": {
+        "x": 0,
+        "y": 1,
+        "width": 20,
+        "height": 18
+       },
+       "visible": true,
+       "opacity": 1,
+       "children": [
+        {
+         "class": "shapeGroup",
+         "name": "Combined-Shape",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 20,
+          "height": 18
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ],
+         "children": [
+          {
+           "class": "shapePath",
+           "name": "Combined-Shape-path",
+           "frame": {
+            "x": 0,
+            "y": 0,
+            "width": 20,
+            "height": 18
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          },
+          {
+           "class": "shapePath",
+           "name": "Combined-Shape-path",
+           "frame": {
+            "x": 5.299999818181818,
+            "y": 1.8,
+            "width": 9.245454727272726,
+            "height": 14.4
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          },
+          {
+           "class": "shapePath",
+           "name": "Combined-Shape-path",
+           "frame": {
+            "x": 1.818181818181818,
+            "y": 14.4,
+            "width": 1.818181818181818,
+            "height": 1.800000000000001
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          },
+          {
+           "class": "shapePath",
+           "name": "Combined-Shape-path",
+           "frame": {
+            "x": 8.935397454545454,
+            "y": 1.8,
+            "width": 9.246420727272726,
+            "height": 1.8
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "class": "group",
+     "name": "Watch later",
+     "frame": {
+      "x": 3,
+      "y": 275,
+      "width": 119,
+      "height": 20
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "group",
+       "name": "tech-25",
+       "frame": {
+        "x": 0,
+        "y": 1,
+        "width": 17,
+        "height": 19
+       },
+       "visible": true,
+       "opacity": 1,
+       "children": [
+        {
+         "class": "shapeGroup",
+         "name": "Shape",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 16.7920921,
+          "height": 18.86356733726839
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ],
+         "children": [
+          {
+           "class": "shapePath",
+           "name": "Shape-path",
+           "frame": {
+            "x": 5.5,
+            "y": 4.621621621621621,
+            "width": 4,
+            "height": 6.162162162162161
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          },
+          {
+           "class": "shapePath",
+           "name": "Shape-path",
+           "frame": {
+            "x": 0,
+            "y": 0,
+            "width": 16.7920921,
+            "height": 18.86356733726839
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          },
+          {
+           "class": "shapePath",
+           "name": "Shape-path",
+           "frame": {
+            "x": 2,
+            "y": 2.054054054054054,
+            "width": 2.62051875,
+            "height": 2.488415724324323
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          },
+          {
+           "class": "shapePath",
+           "name": "Shape-path",
+           "frame": {
+            "x": 12.2426099,
+            "y": 2.054054054054054,
+            "width": 2.5494822,
+            "height": 2.34935041081081
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          },
+          {
+           "class": "shapePath",
+           "name": "Shape-path",
+           "frame": {
+            "x": 2.5,
+            "y": 3.594594594594594,
+            "width": 12,
+            "height": 12.32432432432432
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "class": "text",
+       "name": "Watch later",
+       "frame": {
+        "x": 31,
+        "y": 0,
+        "width": 88,
+        "height": 20
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Watch later",
+        "runs": [
+         {
+          "text": "Watch later",
+          "font": "Muli-Regular",
+          "size": 16,
+          "color": "#898989",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "class": "group",
+     "name": "Trending",
+     "frame": {
+      "x": 3,
+      "y": 48,
+      "width": 96,
+      "height": 21
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "text",
+       "name": "Trending",
+       "frame": {
+        "x": 31,
+        "y": 0,
+        "width": 65,
+        "height": 20
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Trending",
+        "runs": [
+         {
+          "text": "Trending",
+          "font": "Muli-Regular",
+          "size": 16,
+          "color": "#898989",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "group",
+       "name": "ui-01",
+       "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 16,
+        "height": 21
+       },
+       "visible": true,
+       "opacity": 1,
+       "children": [
+        {
+         "class": "shapeGroup",
+         "name": "Path-957-Copy",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 16,
+          "height": 20.52678830370097
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ],
+         "children": [
+          {
+           "class": "shapePath",
+           "name": "Path-957-Copy-path",
+           "frame": {
+            "x": 0,
+            "y": -4.440892098500626e-16,
+            "width": 16,
+            "height": 20.52678830370097
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          },
+          {
+           "class": "shapePath",
+           "name": "Path-957-Copy-path",
+           "frame": {
+            "x": 2,
+            "y": 3.183071464676581,
+            "width": 12,
+            "height": 15.29493635121952
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "class": "group",
+     "name": "Subscriptions",
+     "frame": {
+      "x": 2,
+      "y": 97,
+      "width": 132,
+      "height": 20
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "text",
+       "name": "Subscriptions",
+       "frame": {
+        "x": 32,
+        "y": 0,
+        "width": 100,
+        "height": 20
+       },
+       "visible": true,
+       "opacity": 1,
+       "text": {
+        "string": "Subscriptions",
+        "runs": [
+         {
+          "text": "Subscriptions",
+          "font": "Muli-Regular",
+          "size": 16,
+          "color": "#898989",
+          "lineHeight": null,
+          "letterSpacing": null
+         }
+        ]
+       }
+      },
+      {
+       "class": "group",
+       "name": "ui-45",
+       "frame": {
+        "x": 0,
+        "y": 1,
+        "width": 18,
+        "height": 18
+       },
+       "visible": true,
+       "opacity": 1,
+       "children": [
+        {
+         "class": "shapeGroup",
+         "name": "Combined-Shape",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 17.81120761491645,
+          "height": 18
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ],
+         "children": [
+          {
+           "class": "shapePath",
+           "name": "Combined-Shape-path",
+           "frame": {
+            "x": 2.220446049250313e-16,
+            "y": 6,
+            "width": 17.81120761491645,
+            "height": 12
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          },
+          {
+           "class": "shapePath",
+           "name": "Combined-Shape-path",
+           "frame": {
+            "x": 2.011008798568882,
+            "y": 8.00421135,
+            "width": 13.7888134,
+            "height": 7.99578865
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          },
+          {
+           "class": "shapePath",
+           "name": "Combined-Shape-path",
+           "frame": {
+            "x": 3.905600148568882,
+            "y": 0,
+            "width": 10,
+            "height": 2
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          },
+          {
+           "class": "shapePath",
+           "name": "Combined-Shape-path",
+           "frame": {
+            "x": 1.905600123568882,
+            "y": 3,
+            "width": 14.000000025,
+            "height": 2
+           },
+           "visible": true,
+           "opacity": 1,
+           "fills": [
+            {
+             "type": "solid",
+             "color": "#000000"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "group",
+   "name": "Subscriptions",
+   "frame": {
+    "x": 30,
+    "y": 712,
+    "width": 159,
+    "height": 324
+   },
+   "visible": true,
+   "opacity": 1,
+   "children": [
+    {
+     "class": "text",
+     "name": "Subscriptions",
+     "frame": {
+      "x": 0,
+      "y": 0,
+      "width": 117,
+      "height": 23
+     },
+     "visible": true,
+     "opacity": 1,
+     "text": {
+      "string": "Subscriptions",
+      "runs": [
+       {
+        "text": "Subscriptions",
+        "font": "Muli-Bold",
+        "size": 18,
+        "color": "#000000",
+        "lineHeight": null,
+        "letterSpacing": null
+       }
+      ]
+     }
+    },
+    {
+     "class": "group",
+     "name": "Users",
+     "frame": {
+      "x": 0,
+      "y": 53,
+      "width": 159,
+      "height": 271
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "group",
+       "name": "User 1",
+       "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 159,
+        "height": 26
+       },
+       "visible": true,
+       "opacity": 1,
+       "children": [
+        {
+         "class": "text",
+         "name": "Gussie Singleton",
+         "frame": {
+          "x": 36,
+          "y": 3,
+          "width": 123,
+          "height": 20
+         },
+         "visible": true,
+         "opacity": 1,
+         "text": {
+          "string": "Gussie Singleton",
+          "runs": [
+           {
+            "text": "Gussie Singleton",
+            "font": "Muli-Regular",
+            "size": 16,
+            "color": "#898989",
+            "lineHeight": null,
+            "letterSpacing": null
+           }
+          ]
+         }
+        },
+        {
+         "class": "oval",
+         "name": "Oval",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 26,
+          "height": 26
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "image",
+           "ref": "images/336ea7f775822ac6ecc6dbc2f82709b354943477.png"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "class": "group",
+       "name": "User 2",
+       "frame": {
+        "x": 0,
+        "y": 49,
+        "width": 130,
+        "height": 26
+       },
+       "visible": true,
+       "opacity": 1,
+       "children": [
+        {
+         "class": "text",
+         "name": "Nora Francis",
+         "frame": {
+          "x": 36,
+          "y": 3,
+          "width": 94,
+          "height": 20
+         },
+         "visible": true,
+         "opacity": 1,
+         "text": {
+          "string": "Nora Francis",
+          "runs": [
+           {
+            "text": "Nora Francis",
+            "font": "Muli-Regular",
+            "size": 16,
+            "color": "#898989",
+            "lineHeight": null,
+            "letterSpacing": null
+           }
+          ]
+         }
+        },
+        {
+         "class": "oval",
+         "name": "Oval",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 26,
+          "height": 26
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "image",
+           "ref": "images/62dcae6ea3c338c0fa2ff13dd993d6f943994756.png"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "class": "group",
+       "name": "User 3",
+       "frame": {
+        "x": 0,
+        "y": 98,
+        "width": 124,
+        "height": 26
+       },
+       "visible": true,
+       "opacity": 1,
+       "children": [
+        {
+         "class": "text",
+         "name": "Belle Briggs",
+         "frame": {
+          "x": 36,
+          "y": 3,
+          "width": 88,
+          "height": 20
+         },
+         "visible": true,
+         "opacity": 1,
+         "text": {
+          "string": "Belle Briggs",
+          "runs": [
+           {
+            "text": "Belle Briggs",
+            "font": "Muli-Regular",
+            "size": 16,
+            "color": "#898989",
+            "lineHeight": null,
+            "letterSpacing": null
+           }
+          ]
+         }
+        },
+        {
+         "class": "oval",
+         "name": "Oval",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 26,
+          "height": 26
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "image",
+           "ref": "images/8d431e46064ae1db4facb031cb5b8436f7c8e193.png"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "class": "group",
+       "name": "User 4",
+       "frame": {
+        "x": 0,
+        "y": 147,
+        "width": 138,
+        "height": 26
+       },
+       "visible": true,
+       "opacity": 1,
+       "children": [
+        {
+         "class": "text",
+         "name": "Eunice Cortez",
+         "frame": {
+          "x": 36,
+          "y": 3,
+          "width": 102,
+          "height": 20
+         },
+         "visible": true,
+         "opacity": 1,
+         "text": {
+          "string": "Eunice Cortez",
+          "runs": [
+           {
+            "text": "Eunice Cortez",
+            "font": "Muli-Regular",
+            "size": 16,
+            "color": "#898989",
+            "lineHeight": null,
+            "letterSpacing": null
+           }
+          ]
+         }
+        },
+        {
+         "class": "oval",
+         "name": "Oval",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 26,
+          "height": 26
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "image",
+           "ref": "images/76e894769e9507e5007882c8737bc95f93d7ce5e.png"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "class": "group",
+       "name": "User 5",
+       "frame": {
+        "x": 0,
+        "y": 196,
+        "width": 145,
+        "height": 26
+       },
+       "visible": true,
+       "opacity": 1,
+       "children": [
+        {
+         "class": "text",
+         "name": "Emma Hanson",
+         "frame": {
+          "x": 36,
+          "y": 3,
+          "width": 109,
+          "height": 20
+         },
+         "visible": true,
+         "opacity": 1,
+         "text": {
+          "string": "Emma Hanson",
+          "runs": [
+           {
+            "text": "Emma Hanson",
+            "font": "Muli-Regular",
+            "size": 16,
+            "color": "#898989",
+            "lineHeight": null,
+            "letterSpacing": null
+           }
+          ]
+         }
+        },
+        {
+         "class": "oval",
+         "name": "Oval",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 26,
+          "height": 26
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "image",
+           "ref": "images/dab1889a4a767f95f7c7ee11a385452ed4b6aeaf.png"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "class": "group",
+       "name": "User 6",
+       "frame": {
+        "x": 0,
+        "y": 245,
+        "width": 117,
+        "height": 26
+       },
+       "visible": true,
+       "opacity": 1,
+       "children": [
+        {
+         "class": "text",
+         "name": "Leah Berry",
+         "frame": {
+          "x": 36,
+          "y": 3,
+          "width": 81,
+          "height": 20
+         },
+         "visible": true,
+         "opacity": 1,
+         "text": {
+          "string": "Leah Berry",
+          "runs": [
+           {
+            "text": "Leah Berry",
+            "font": "Muli-Regular",
+            "size": 16,
+            "color": "#898989",
+            "lineHeight": null,
+            "letterSpacing": null
+           }
+          ]
+         }
+        },
+        {
+         "class": "oval",
+         "name": "Oval",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 26,
+          "height": 26
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "image",
+           "ref": "images/8fb65c19677a1d8770ff89a500350d6b3aada798.png"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "group",
+   "name": "Setting",
+   "frame": {
+    "x": 34,
+    "y": 1140,
+    "width": 84,
+    "height": 20
+   },
+   "visible": true,
+   "opacity": 1,
+   "children": [
+    {
+     "class": "text",
+     "name": "Setting",
+     "frame": {
+      "x": 31,
+      "y": 0,
+      "width": 53,
+      "height": 20
+     },
+     "visible": true,
+     "opacity": 1,
+     "text": {
+      "string": "Setting",
+      "runs": [
+       {
+        "text": "Setting",
+        "font": "Muli-Regular",
+        "size": 16,
+        "color": "#c2c2c2",
+        "lineHeight": null,
+        "letterSpacing": null
+       }
+      ]
+     }
+    },
+    {
+     "class": "group",
+     "name": "ui-46",
+     "frame": {
+      "x": 0,
+      "y": 0,
+      "width": 19,
+      "height": 20
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "shapeGroup",
+       "name": "Combined-Shape",
+       "frame": {
+        "x": 1.307661534610816e-09,
+        "y": 0,
+        "width": 18.70375183321034,
+        "height": 20
+       },
+       "visible": true,
+       "opacity": 1,
+       "fills": [
+        {
+         "type": "solid",
+         "color": "#000000"
+        }
+       ],
+       "children": [
+        {
+         "class": "shapePath",
+         "name": "Combined-Shape-path",
+         "frame": {
+          "x": 2.220446049250313e-16,
+          "y": 0,
+          "width": 18.70375183321034,
+          "height": 20
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        },
+        {
+         "class": "shapePath",
+         "name": "Combined-Shape-path",
+         "frame": {
+          "x": 2.057317618070603,
+          "y": 1.971378215241599,
+          "width": 14.58915016650096,
+          "height": 16.05724356889467
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        },
+        {
+         "class": "shapePath",
+         "name": "Combined-Shape-path",
+         "frame": {
+          "x": 6.351861799346169,
+          "y": 7,
+          "width": 6,
+          "height": 6
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        },
+        {
+         "class": "shapePath",
+         "name": "Combined-Shape-path",
+         "frame": {
+          "x": 8.35186179934617,
+          "y": 9,
+          "width": 2,
+          "height": 2
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "group",
+   "name": "Icons",
+   "frame": {
+    "x": 1590,
+    "y": 23,
+    "width": 175,
+    "height": 32
+   },
+   "visible": true,
+   "opacity": 1,
+   "children": [
+    {
+     "class": "group",
+     "name": "ui-11",
+     "frame": {
+      "x": 148,
+      "y": 6,
+      "width": 22,
+      "height": 26
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "shapeGroup",
+       "name": "Combined-Shape",
+       "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 22,
+        "height": 26
+       },
+       "visible": true,
+       "opacity": 1,
+       "fills": [
+        {
+         "type": "solid",
+         "color": "#000000"
+        }
+       ],
+       "children": [
+        {
+         "class": "shapePath",
+         "name": "Combined-Shape-path",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 22,
+          "height": 26
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        },
+        {
+         "class": "shapePath",
+         "name": "Combined-Shape-path",
+         "frame": {
+          "x": 9.777777777777779,
+          "y": 22.45454545454546,
+          "width": 2.444438577777778,
+          "height": 1.18181818181818
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        },
+        {
+         "class": "shapePath",
+         "name": "Combined-Shape-path",
+         "frame": {
+          "x": 2.444444444444445,
+          "y": 4.727272727272728,
+          "width": 17.11111111111111,
+          "height": 15.36363636363637
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "class": "shapeGroup",
+     "name": "Combined Shape",
+     "frame": {
+      "x": 77,
+      "y": 9,
+      "width": 21,
+      "height": 21
+     },
+     "visible": true,
+     "opacity": 1,
+     "fills": [
+      {
+       "type": "solid",
+       "color": "#000000"
+      }
+     ],
+     "children": [
+      {
+       "class": "shapePath",
+       "name": "Path",
+       "frame": {
+        "x": 0,
+        "y": 16,
+        "width": 5,
+        "height": 5
+       },
+       "visible": true,
+       "opacity": 1,
+       "fills": [
+        {
+         "type": "solid",
+         "color": "#000000"
+        }
+       ]
+      },
+      {
+       "class": "shapePath",
+       "name": "Path Copy",
+       "frame": {
+        "x": 8,
+        "y": 16,
+        "width": 5,
+        "height": 5
+       },
+       "visible": true,
+       "opacity": 1,
+       "fills": [
+        {
+         "type": "solid",
+         "color": "#000000"
+        }
+       ]
+      },
+      {
+       "class": "shapePath",
+       "name": "Path Copy 2",
+       "frame": {
+        "x": 16,
+        "y": 16,
+        "width": 5,
+        "height": 5
+       },
+       "visible": true,
+       "opacity": 1,
+       "fills": [
+        {
+         "type": "solid",
+         "color": "#000000"
+        }
+       ]
+      },
+      {
+       "class": "shapePath",
+       "name": "Path",
+       "frame": {
+        "x": 0,
+        "y": 8,
+        "width": 5,
+        "height": 5
+       },
+       "visible": true,
+       "opacity": 1,
+       "fills": [
+        {
+         "type": "solid",
+         "color": "#000000"
+        }
+       ]
+      },
+      {
+       "class": "shapePath",
+       "name": "Path Copy 3",
+       "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 5,
+        "height": 5
+       },
+       "visible": true,
+       "opacity": 1,
+       "fills": [
+        {
+         "type": "solid",
+         "color": "#000000"
+        }
+       ]
+      },
+      {
+       "class": "shapePath",
+       "name": "Path Copy",
+       "frame": {
+        "x": 8,
+        "y": 8,
+        "width": 5,
+        "height": 5
+       },
+       "visible": true,
+       "opacity": 1,
+       "fills": [
+        {
+         "type": "solid",
+         "color": "#000000"
+        }
+       ]
+      },
+      {
+       "class": "shapePath",
+       "name": "Path Copy 4",
+       "frame": {
+        "x": 8,
+        "y": 0,
+        "width": 5,
+        "height": 5
+       },
+       "visible": true,
+       "opacity": 1,
+       "fills": [
+        {
+         "type": "solid",
+         "color": "#000000"
+        }
+       ]
+      },
+      {
+       "class": "shapePath",
+       "name": "Path Copy 2",
+       "frame": {
+        "x": 16,
+        "y": 8,
+        "width": 5,
+        "height": 5
+       },
+       "visible": true,
+       "opacity": 1,
+       "fills": [
+        {
+         "type": "solid",
+         "color": "#000000"
+        }
+       ]
+      },
+      {
+       "class": "shapePath",
+       "name": "Path Copy 5",
+       "frame": {
+        "x": 16,
+        "y": 0,
+        "width": 5,
+        "height": 5
+       },
+       "visible": true,
+       "opacity": 1,
+       "fills": [
+        {
+         "type": "solid",
+         "color": "#000000"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "class": "oval",
+     "name": "Oval",
+     "frame": {
+      "x": 157,
+      "y": 0,
+      "width": 18,
+      "height": 18
+     },
+     "visible": true,
+     "opacity": 1,
+     "fills": [
+      {
+       "type": "solid",
+       "color": "#ff0000"
+      }
+     ],
+     "borders": [
+      {
+       "color": "#ffffff",
+       "thickness": 1
+      }
+     ]
+    },
+    {
+     "class": "text",
+     "name": "3",
+     "frame": {
+      "x": 163,
+      "y": 1,
+      "width": 8,
+      "height": 15
+     },
+     "visible": true,
+     "opacity": 1,
+     "text": {
+      "string": "3",
+      "runs": [
+       {
+        "text": "3",
+        "font": "Muli-Bold",
+        "size": 12,
+        "color": "#ffffff",
+        "lineHeight": null,
+        "letterSpacing": null
+       }
+      ]
+     }
+    },
+    {
+     "class": "group",
+     "name": "phone-18",
+     "frame": {
+      "x": 0,
+      "y": 9,
+      "width": 27,
+      "height": 20
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "shapeGroup",
+       "name": "Combined-Shape",
+       "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 27,
+        "height": 20
+       },
+       "visible": true,
+       "opacity": 1,
+       "fills": [
+        {
+         "type": "solid",
+         "color": "#000000"
+        }
+       ],
+       "children": [
+        {
+         "class": "shapePath",
+         "name": "Combined-Shape-path",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 27,
+          "height": 20
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        },
+        {
+         "class": "shapePath",
+         "name": "Combined-Shape-path",
+         "frame": {
+          "x": 2.454545454545455,
+          "y": 2.5,
+          "width": 13.5,
+          "height": 15
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        },
+        {
+         "class": "shapePath",
+         "name": "Combined-Shape-path",
+         "frame": {
+          "x": 4.909090909090909,
+          "y": 12.5,
+          "width": 8.59090909090909,
+          "height": 2.5
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        },
+        {
+         "class": "shapePath",
+         "name": "Combined-Shape-path",
+         "frame": {
+          "x": 18.42397220454545,
+          "y": 4.996602999999999,
+          "width": 6.12148234090909,
+          "height": 10.003212875
+         },
+         "visible": true,
+         "opacity": 1,
+         "fills": [
+          {
+           "type": "solid",
+           "color": "#000000"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "group",
+   "name": "Userpic",
+   "frame": {
+    "x": 1810,
+    "y": 22,
+    "width": 40,
+    "height": 40
+   },
+   "visible": true,
+   "opacity": 1,
+   "children": [
+    {
+     "class": "oval",
+     "name": "Userpic",
+     "frame": {
+      "x": 0,
+      "y": 0,
+      "width": 40,
+      "height": 40
+     },
+     "visible": true,
+     "opacity": 1,
+     "fills": [
+      {
+       "type": "image",
+       "ref": "images/5ffc75bcadcfa11416da6c1630f77889fdf0046c.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "group",
+   "name": "Search",
+   "frame": {
+    "x": 255,
+    "y": 20,
+    "width": 830,
+    "height": 44
+   },
+   "visible": true,
+   "opacity": 1,
+   "children": [
+    {
+     "class": "rectangle",
+     "name": "Rectangle",
+     "frame": {
+      "x": 0,
+      "y": 0,
+      "width": 830,
+      "height": 44
+     },
+     "visible": true,
+     "opacity": 1,
+     "radius": 22,
+     "fills": [
+      {
+       "type": "solid",
+       "color": "#ebebeb"
+      }
+     ]
+    },
+    {
+     "class": "text",
+     "name": "Search",
+     "frame": {
+      "x": 23,
+      "y": 12,
+      "width": 52,
+      "height": 20
+     },
+     "visible": true,
+     "opacity": 1,
+     "text": {
+      "string": "Search",
+      "runs": [
+       {
+        "text": "Search",
+        "font": "Muli-Regular",
+        "size": 16,
+        "color": "#30384c",
+        "lineHeight": null,
+        "letterSpacing": null
+       }
+      ]
+     }
+    },
+    {
+     "class": "group",
+     "name": "search",
+     "frame": {
+      "x": 794,
+      "y": 13,
+      "width": 19,
+      "height": 19
+     },
+     "visible": true,
+     "opacity": 1,
+     "children": [
+      {
+       "class": "shapeGroup",
+       "name": "Shape",
+       "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 18.20531440875997,
+        "height": 18.20533184033923
+       },
+       "visible": true,
+       "opacity": 1,
+       "fills": [
+        {
+         "type": "solid",
+         "color": "#000000"
+        }
+       ],
+       "children": [
+        {
+         "class": "shapePath",
+         "name": "Path",
+         "frame": {
+          "x": 2.000520402286295,
+          "y": 2.000520312879326,
+          "width": 12,
+          "height": 12
+         },
+         "visible": true,
+         "opacity": 1
+        },
+        {
+         "class": "shapePath",
+         "name": "Path",
+         "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 18.20531440875997,
+          "height": 18.20533184033923
+         },
+         "visible": true,
+         "opacity": 1
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "group",
+   "name": "Menu",
+   "frame": {
+    "x": 32,
+    "y": 34,
+    "width": 20,
+    "height": 17
+   },
+   "visible": true,
+   "opacity": 1,
+   "children": [
+    {
+     "class": "shapeGroup",
+     "name": "Combined Shape",
+     "frame": {
+      "x": 0,
+      "y": 0,
+      "width": 20,
+      "height": 17
+     },
+     "visible": true,
+     "opacity": 1,
+     "fills": [
+      {
+       "type": "solid",
+       "color": "#1f2022"
+      }
+     ],
+     "children": [
+      {
+       "class": "shapePath",
+       "name": "Path",
+       "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 20,
+        "height": 3
+       },
+       "visible": true,
+       "opacity": 1,
+       "fills": [
+        {
+         "type": "solid",
+         "color": "#1f2022"
+        }
+       ]
+      },
+      {
+       "class": "shapePath",
+       "name": "Path",
+       "frame": {
+        "x": 0,
+        "y": 7,
+        "width": 20,
+        "height": 3
+       },
+       "visible": true,
+       "opacity": 1,
+       "fills": [
+        {
+         "type": "solid",
+         "color": "#1f2022"
+        }
+       ]
+      },
+      {
+       "class": "shapePath",
+       "name": "Path",
+       "frame": {
+        "x": 0,
+        "y": 14,
+        "width": 20,
+        "height": 3
+       },
+       "visible": true,
+       "opacity": 1,
+       "fills": [
+        {
+         "type": "solid",
+         "color": "#1f2022"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

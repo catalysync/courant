@@ -1,0 +1,793 @@
+## DARK home-page  (artboard background: bg #17171e)
+artboard 'Home Page' x=-3711 y=-600 w=1920 h=1200 fill=#ffffff
+  group 'Menu' x=31 y=114 w=134 h=540
+    group 'Favourites' x=2 y=324 w=110 h=20
+      text 'Favourites' x=32 y=0 w=78 h=20
+        text "Favourites" Muli-Regular 16 #ffffff
+      group 'ui-02' x=0 y=1 w=19 h=18
+        shapeGroup 'Star-7' x=0 y=0 w=19 h=18 fill=#ffffff
+          shapePath 'Star-7-path' x=2 y=3 w=14 h=13 fill=#000000
+          shapePath 'Star-7-path' x=0 y=0 w=19 h=18 fill=#000000
+    group 'Liked videos' x=2 y=373 w=123 h=20
+      text 'Liked videos' x=32 y=0 w=91 h=20
+        text "Liked videos" Muli-Regular 16 #ffffff
+      group 'ui-03' x=0 y=1 w=18 h=17
+        shapeGroup 'Combined-Shape' x=0 y=0 w=18 h=17 fill=#ffffff
+          shapePath 'Combined-Shape-path' x=2 y=2 w=14 h=13 fill=#000000
+          shapePath 'Combined-Shape-path' x=0 y=0 w=18 h=17 fill=#000000
+    group 'Music' x=2 y=422 w=75 h=20
+      text 'Music' x=32 y=0 w=43 h=20
+        text "Music" Muli-Regular 16 #ffffff
+      group 'ui-80' x=0 y=0 w=18 h=20
+        shapeGroup 'Combined-Shape' x=0 y=0 w=18 h=20 fill=#ffffff
+          shapePath 'Combined-Shape-path' x=6 y=2 w=10 h=4 fill=#000000
+          shapePath 'Combined-Shape-path' x=0 y=0 w=18 h=20 fill=#000000
+          shapePath 'Combined-Shape-path' x=14 y=13 w=3 h=3 fill=#000000
+          shapePath 'Combined-Shape-path' x=2 y=15 w=3 h=3 fill=#000000
+    group 'Games' x=0 y=471 w=86 h=20
+      text 'Games' x=34 y=0 w=52 h=20
+        text "Games" Muli-Regular 16 #ffffff
+      group 'tech-02' x=0 y=3 w=22 h=16
+        shapeGroup 'Combined-Shape' x=0 y=0 w=22 h=16 fill=#ffffff
+          shapePath 'Combined-Shape-path' x=0 y=0 w=22 h=16 fill=#000000
+          shapePath 'Combined-Shape-path' x=2 y=2 w=18 h=12 fill=#000000
+          shapePath 'Combined-Shape-path' x=15 y=4 w=2 h=2 fill=#000000
+          shapePath 'Combined-Shape-path' x=15 y=8 w=2 h=2 fill=#000000
+          shapePath 'Combined-Shape-path' x=16 y=6 w=2 h=2 fill=#000000
+          shapePath 'Combined-Shape-path' x=13 y=6 w=2 h=2 fill=#000000
+          shapePath 'Combined-Shape-path' x=4 y=4 w=6 h=5 fill=#000000
+          shapePath 'Combined-Shape-path' x=5 y=6 w=2 h=2 fill=#000000
+    group 'Show more' x=4 y=520 w=115 h=20
+      text 'Show more' x=30 y=0 w=85 h=20
+        text "Show more" Muli-Regular 16 #ffffff
+      group 'chevron-down' x=0 y=8 w=14 h=8
+        shapePath 'Path' x=0 y=0 w=13 h=8 fill=#ffffff
+    group 'Home' x=1 y=0 w=78 h=20
+      text 'Home' x=33 y=0 w=45 h=20
+        text "Home" Muli-Regular 16 #ff0000
+      group 'ui-71' x=0 y=0 w=20 h=19
+        shapeGroup 'Combined-Shape' x=0 y=0 w=20 h=19 fill=#ff0000
+          shapePath 'Combined-Shape-path' x=4 y=2 w=13 h=15 fill=#000000
+          shapePath 'Combined-Shape-path' x=0 y=0 w=20 h=19 fill=#000000
+          shapePath 'Combined-Shape-path' x=8 y=13 w=4 h=5 fill=#000000
+    group 'Library' x=1 y=177 w=86 h=20
+      text 'Library' x=33 y=0 w=53 h=20
+        text "Library" Muli-Regular 16 #ffffff
+      group 'documents-11' x=0 y=2 w=20 h=16
+        shapeGroup 'Combined-Shape' x=0 y=0 w=20 h=16 fill=#ffffff
+          shapePath 'Combined-Shape-path' x=2 y=2 w=16 h=12 fill=#000000
+          shapePath 'Combined-Shape-path' x=0 y=0 w=20 h=16 fill=#000000
+    group 'History' x=1 y=226 w=87 h=20
+      text 'History' x=33 y=0 w=54 h=20
+        text "History" Muli-Regular 16 #ffffff
+      group 'others-07' x=0 y=1 w=20 h=18
+        shapeGroup 'Combined-Shape' x=0 y=0 w=20 h=18 fill=#ffffff
+          shapePath 'Combined-Shape-path' x=0 y=0 w=20 h=18 fill=#000000
+          shapePath 'Combined-Shape-path' x=5 y=2 w=9 h=14 fill=#000000
+          shapePath 'Combined-Shape-path' x=2 y=14 w=2 h=2 fill=#000000
+          shapePath 'Combined-Shape-path' x=9 y=2 w=9 h=2 fill=#000000
+    group 'Watch later' x=3 y=275 w=119 h=20
+      group 'tech-25' x=0 y=1 w=17 h=19
+        shapeGroup 'Shape' x=0 y=0 w=17 h=19 fill=#ffffff
+          shapePath 'Shape-path' x=6 y=5 w=4 h=6 fill=#000000
+          shapePath 'Shape-path' x=0 y=0 w=17 h=19 fill=#000000
+          shapePath 'Shape-path' x=2 y=2 w=3 h=2 fill=#000000
+          shapePath 'Shape-path' x=12 y=2 w=3 h=2 fill=#000000
+          shapePath 'Shape-path' x=2 y=4 w=12 h=12 fill=#000000
+      text 'Watch later' x=31 y=0 w=88 h=20
+        text "Watch later" Muli-Regular 16 #ffffff
+    group 'Trending' x=3 y=48 w=96 h=21
+      text 'Trending' x=31 y=0 w=65 h=20
+        text "Trending" Muli-Regular 16 #ffffff
+      group 'ui-01' x=0 y=0 w=16 h=21
+        shapeGroup 'Path-957-Copy' x=0 y=0 w=16 h=21 fill=#ffffff
+          shapePath 'Path-957-Copy-path' x=0 y=-0 w=16 h=21 fill=#000000
+          shapePath 'Path-957-Copy-path' x=2 y=3 w=12 h=15 fill=#000000
+    group 'Subscriptions' x=2 y=97 w=132 h=20
+      text 'Subscriptions' x=32 y=0 w=100 h=20
+        text "Subscriptions" Muli-Regular 16 #ffffff
+      group 'ui-45' x=0 y=1 w=18 h=18
+        shapeGroup 'Combined-Shape' x=0 y=0 w=18 h=18 fill=#ffffff
+          shapePath 'Combined-Shape-path' x=0 y=6 w=18 h=12 fill=#000000
+          shapePath 'Combined-Shape-path' x=2 y=8 w=14 h=8 fill=#000000
+          shapePath 'Combined-Shape-path' x=4 y=0 w=10 h=2 fill=#000000
+          shapePath 'Combined-Shape-path' x=2 y=3 w=14 h=2 fill=#000000
+  group 'Icons' x=1590 y=23 w=175 h=32
+    group 'ui-11' x=148 y=6 w=22 h=26
+      shapeGroup 'Combined-Shape' x=0 y=0 w=22 h=26 fill=#ffffff
+        shapePath 'Combined-Shape-path' x=0 y=0 w=22 h=26 fill=#000000
+        shapePath 'Combined-Shape-path' x=10 y=22 w=2 h=1 fill=#000000
+        shapePath 'Combined-Shape-path' x=2 y=5 w=17 h=15 fill=#000000
+    shapeGroup 'Combined Shape' x=77 y=9 w=21 h=21 fill=#ffffff
+      shapePath 'Path' x=0 y=16 w=5 h=5 fill=#000000
+      shapePath 'Path Copy' x=8 y=16 w=5 h=5 fill=#000000
+      shapePath 'Path Copy 2' x=16 y=16 w=5 h=5 fill=#000000
+      shapePath 'Path' x=0 y=8 w=5 h=5 fill=#000000
+      shapePath 'Path Copy 3' x=0 y=0 w=5 h=5 fill=#000000
+      shapePath 'Path Copy' x=8 y=8 w=5 h=5 fill=#000000
+      shapePath 'Path Copy 4' x=8 y=0 w=5 h=5 fill=#000000
+      shapePath 'Path Copy 2' x=16 y=8 w=5 h=5 fill=#000000
+      shapePath 'Path Copy 5' x=16 y=0 w=5 h=5 fill=#000000
+    oval 'Oval' x=157 y=0 w=18 h=18 fill=#ff0000
+    text '3' x=163 y=1 w=8 h=15
+      text "3" Muli-Bold 12 #ffffff
+    group 'phone-18' x=0 y=9 w=27 h=20
+      shapeGroup 'Combined-Shape' x=0 y=0 w=27 h=20 fill=#ffffff
+        shapePath 'Combined-Shape-path' x=0 y=0 w=27 h=20 fill=#000000
+        shapePath 'Combined-Shape-path' x=2 y=2 w=14 h=15 fill=#000000
+        shapePath 'Combined-Shape-path' x=5 y=12 w=9 h=2 fill=#000000
+        shapePath 'Combined-Shape-path' x=18 y=5 w=6 h=10 fill=#000000
+  group 'Dollie Blair' x=255 y=114 w=1700 h=280
+    group 'Video' x=580 y=80 w=250 h=200
+      text 'Asteroids' x=0 y=160 w=73 h=20
+        text "Asteroids" Muli-Bold 16 #ffffff
+      rectangle 'Cover' x=0 y=0 w=250 h=150 r=14 fill=image
+      text '43k views · 12 days' x=0 y=184 w=152 h=16
+        text "43k views  ·  12 days ago" Muli-Regular 13 #ffffff
+      text 'Dollie Blair' x=185 y=184 w=65 h=16
+        text "Dollie Blair" Muli-Regular 13 #ffffff
+      group 'Time' x=193 y=116 w=47 h=24
+        rectangle 'Rectangle' x=0 y=0 w=47 h=24 r=12 fill=#000000
+        text '5:32' x=8 y=3 w=29 h=18
+          text "5:32" Muli-Regular 14 #ffffff
+    group 'Video' x=0 y=80 w=250 h=200
+      rectangle 'Cover' x=0 y=0 w=250 h=150 r=14 fill=image
+      group 'Time' x=193 y=116 w=47 h=24
+        rectangle 'Rectangle' x=0 y=0 w=47 h=24 r=12 fill=#000000
+        text '4:15' x=9 y=3 w=29 h=18
+          text "4:15" Muli-Regular 14 #ffffff
+      text '80k views · 3 days a' x=0 y=184 w=144 h=16
+        text "80k views  ·  3 days ago" Muli-Regular 13 #ffffff
+      text 'Dollie Blair' x=185 y=184 w=65 h=16
+        text "Dollie Blair" Muli-Regular 13 #ffffff
+      text 'A Brief History Of C' x=0 y=160 w=205 h=20
+        text "A Brief History Of Creation" Muli-Bold 16 #ffffff
+    group 'Video' x=870 y=80 w=250 h=200
+      text '11k views · 6 months' x=0 y=184 w=160 h=16
+        text "11k views  ·  6 months ago" Muli-Regular 13 #ffffff
+      text 'Dollie Blair' x=185 y=184 w=65 h=16
+        text "Dollie Blair" Muli-Regular 13 #ffffff
+      rectangle 'Cover' x=0 y=0 w=250 h=150 r=14 fill=image
+      text 'Telescopes 101' x=0 y=160 w=116 h=20
+        text "Telescopes 101" Muli-Bold 16 #ffffff
+      group 'Time' x=193 y=116 w=47 h=24
+        rectangle 'Rectangle' x=0 y=0 w=47 h=24 r=12 fill=#000000
+        text '6:40' x=8 y=3 w=29 h=18
+          text "6:40" Muli-Regular 14 #ffffff
+    group 'Video' x=290 y=80 w=250 h=200
+      text '123k views · 1 month' x=0 y=184 w=168 h=16
+        text "123k views  ·  1 months ago" Muli-Regular 13 #ffffff
+      text 'Dollie Blair' x=185 y=184 w=65 h=16
+        text "Dollie Blair" Muli-Regular 13 #ffffff
+      rectangle 'Cover' x=0 y=0 w=250 h=150 r=14 fill=image
+      text 'Selecting The Right' x=0 y=160 w=194 h=20
+        text "Selecting The Right Hotel" Muli-Bold 16 #ffffff
+      group 'Time' x=193 y=116 w=47 h=24
+        rectangle 'Rectangle' x=0 y=0 w=47 h=24 r=12 fill=#000000
+        text '8:00' x=8 y=3 w=29 h=18
+          text "8:00" Muli-Regular 14 #ffffff
+    group 'Video' x=1160 y=80 w=250 h=200
+      text '18k views · 2 days a' x=0 y=184 w=144 h=16
+        text "18k views  ·  2 days ago" Muli-Regular 13 #ffffff
+      text 'Dollie Blair' x=185 y=184 w=65 h=16
+        text "Dollie Blair" Muli-Regular 13 #ffffff
+      rectangle 'Cover' x=0 y=0 w=250 h=150 r=14 fill=image
+      text 'Medical Care Is Just' x=0 y=160 w=150 h=20
+        text "Medical Care Is Just" Muli-Bold 16 #ffffff
+      group 'Time' x=193 y=116 w=47 h=24
+        rectangle 'Rectangle' x=0 y=0 w=47 h=24 r=12 fill=#000000
+        text '1:45' x=8 y=3 w=29 h=18
+          text "1:45" Muli-Regular 14 #ffffff
+    group 'Video' x=1450 y=80 w=250 h=200
+      text '67k views · 4 months' x=0 y=184 w=160 h=16
+        text "67k views  ·  4 months ago" Muli-Regular 13 #ffffff
+      text 'Dollie Blair' x=185 y=184 w=65 h=16
+        text "Dollie Blair" Muli-Regular 13 #ffffff
+      rectangle 'Cover' x=0 y=0 w=250 h=150 r=14 fill=image
+      text 'Moon Gazing' x=0 y=160 w=101 h=20
+        text "Moon Gazing" Muli-Bold 16 #ffffff
+      group 'Time' x=193 y=116 w=47 h=24
+        rectangle 'Rectangle' x=0 y=0 w=47 h=24 r=12 fill=#000000
+        text '2:12' x=8 y=3 w=29 h=18
+          text "2:12" Muli-Regular 14 #ffffff
+    group 'Dollie Blair' x=0 y=0 w=205 h=50
+      text 'Dollie Blair' x=70 y=9 w=135 h=33
+        text "Dollie Blair" Muli-Bold 26 #ffffff
+      oval 'Oval' x=0 y=0 w=50 h=50 fill=image
+  group 'Search' x=255 y=20 w=830 h=44
+    rectangle 'Rectangle' x=0 y=0 w=830 h=44 r=22 fill=#ebebeb
+    text 'Search' x=23 y=12 w=52 h=20
+      text "Search" Muli-Regular 16 #ffffff
+    group 'search' x=794 y=13 w=19 h=19
+      shapeGroup 'Shape' x=0 y=0 w=18 h=18 fill=#ffffff
+        shapePath 'Path' x=2 y=2 w=12 h=12
+        shapePath 'Path' x=0 y=0 w=18 h=18
+  group 'Recommended' x=255 y=443 w=1705 h=364
+    group 'Video' x=0 y=63 w=546 h=301
+      text '34k views · 5 months' x=0 y=285 w=160 h=16
+        text "34k views  ·  5 months ago" Muli-Regular 13 #ffffff
+      text 'Gussie French' x=462 y=285 w=84 h=16
+        text "Gussie French" Muli-Regular 13 #ffffff
+      text 'Dude You Re Getting' x=0 y=260 w=253 h=20
+        text "Dude You Re Getting A Telescope" Muli-Bold 16 #ffffff
+      rectangle 'Cover' x=0 y=0 w=540 h=250 r=14 fill=image
+      group 'Time' x=483 y=216 w=47 h=24
+        rectangle 'Rectangle' x=0 y=0 w=47 h=24 r=12 fill=#000000
+        text '3:40' x=8 y=3 w=29 h=18
+          text "3:40" Muli-Regular 14 #ffffff
+    group 'Video' x=580 y=63 w=548 h=301
+      text '54k views · 11 month' x=0 y=285 w=168 h=16
+        text "54k views  ·  11 months ago" Muli-Regular 13 #ffffff
+      text 'Edward Osborne' x=446 y=285 w=102 h=16
+        text "Edward Osborne" Muli-Regular 13 #ffffff
+      text 'Moon Gazing' x=0 y=260 w=101 h=20
+        text "Moon Gazing" Muli-Bold 16 #ffffff
+      text 'Dollie Blair' x=230 y=65 w=60 h=15
+        text "Dollie Blair" Muli-Regular 12 #ff0000
+      rectangle 'Cover' x=0 y=0 w=540 h=250 r=14 fill=image
+      group 'Time' x=483 y=216 w=47 h=24
+        rectangle 'Rectangle' x=0 y=0 w=47 h=24 r=12 fill=#000000
+        text '2:12' x=9 y=3 w=29 h=18
+          text "2:12" Muli-Regular 14 #ffffff
+    group 'Video' x=1160 y=63 w=545 h=301
+      text '125k views · 4 month' x=0 y=285 w=168 h=16
+        text "125k views  ·  4 months ago" Muli-Regular 13 #ffffff
+      text 'Dollie Blair' x=480 y=285 w=65 h=16
+        text "Dollie Blair" Muli-Regular 13 #ffffff
+      text 'Moon Gazing' x=0 y=260 w=101 h=20
+        text "Moon Gazing" Muli-Bold 16 #ffffff
+      text 'Dollie Blair' x=230 y=65 w=60 h=15
+        text "Dollie Blair" Muli-Regular 12 #ff0000
+      rectangle 'Cover' x=0 y=0 w=540 h=250 r=14 fill=image
+      group 'Time' x=483 y=216 w=47 h=24
+        rectangle 'Rectangle' x=0 y=0 w=47 h=24 r=12 fill=#000000
+        text '2:12' x=8 y=3 w=29 h=18
+          text "2:12" Muli-Regular 14 #ffffff
+    text 'Recommended' x=0 y=0 w=185 h=33
+      text "Recommended" Muli-Bold 26 #ffffff
+  group 'Food & Drink' x=255 y=856 w=1700 h=280
+    group 'Video' x=0 y=80 w=250 h=200
+      rectangle 'Cover' x=0 y=0 w=250 h=150 r=14 fill=image
+      group 'Time' x=193 y=116 w=47 h=24
+        rectangle 'Rectangle' x=0 y=0 w=47 h=24 r=12 fill=#000000
+        text '7:36' x=8 y=3 w=29 h=18
+          text "7:36" Muli-Regular 14 #ffffff
+      text '240k views · 4 month' x=0 y=184 w=168 h=16
+        text "240k views  ·  4 months ago" Muli-Regular 13 #ffffff
+      text 'Food & Drink' x=172 y=184 w=78 h=16
+        text "Food & Drink" Muli-Regular 13 #ffffff
+      text 'Astronomy Or Astrolo' x=0 y=160 w=185 h=20
+        text "Astronomy Or Astrology" Muli-Bold 16 #ffffff
+    group 'Video' x=290 y=80 w=250 h=200
+      rectangle 'Cover' x=0 y=0 w=250 h=150 r=14 fill=image
+      group 'Time' x=193 y=116 w=47 h=24
+        rectangle 'Rectangle' x=0 y=0 w=47 h=24 r=12 fill=#000000
+        text '2:19' x=8 y=3 w=29 h=18
+          text "2:19" Muli-Regular 14 #ffffff
+      text '13k views · 15 days' x=0 y=184 w=152 h=16
+        text "13k views  ·  15 days ago" Muli-Regular 13 #ffffff
+      text 'Food & Drink' x=172 y=184 w=78 h=16
+        text "Food & Drink" Muli-Regular 13 #ffffff
+      text 'Advertising Outdoors' x=0 y=158 w=164 h=20
+        text "Advertising Outdoors" Muli-Bold 16 #ffffff
+    group 'Video' x=580 y=80 w=250 h=200
+      rectangle 'Cover' x=0 y=0 w=250 h=150 r=14 fill=image
+      group 'Time' x=193 y=116 w=47 h=24
+        rectangle 'Rectangle' x=0 y=0 w=47 h=24 r=12 fill=#000000
+        text '9:05' x=8 y=3 w=29 h=18
+          text "9:05" Muli-Regular 14 #ffffff
+      text '1k views · 11 months' x=0 y=184 w=160 h=16
+        text "1k views  ·  11 months ago" Muli-Regular 13 #ffffff
+      text 'Food & Drink' x=172 y=184 w=78 h=16
+        text "Food & Drink" Muli-Regular 13 #ffffff
+      text 'Radio Astronomy' x=0 y=160 w=133 h=20
+        text "Radio Astronomy" Muli-Bold 16 #ffffff
+    group 'Video' x=870 y=80 w=250 h=200
+      rectangle 'Cover' x=0 y=0 w=250 h=150 r=14 fill=image
+      group 'Time' x=193 y=116 w=47 h=24
+        rectangle 'Rectangle' x=0 y=0 w=47 h=24 r=12 fill=#000000
+        text '3:40' x=8 y=3 w=29 h=18
+          text "3:40" Muli-Regular 14 #ffffff
+      text '45k views · 2 months' x=0 y=184 w=160 h=16
+        text "45k views  ·  2 months ago" Muli-Regular 13 #ffffff
+      text 'Food & Drink' x=172 y=184 w=78 h=16
+        text "Food & Drink" Muli-Regular 13 #ffffff
+      text 'A Good Autoresponder' x=0 y=160 w=176 h=20
+        text "A Good Autoresponder" Muli-Bold 16 #ffffff
+    group 'Video' x=1160 y=80 w=250 h=200
+      rectangle 'Cover' x=0 y=0 w=250 h=150 r=14 fill=image
+      group 'Time' x=193 y=116 w=47 h=24
+        rectangle 'Rectangle' x=0 y=0 w=47 h=24 r=12 fill=#000000
+        text '1:56' x=9 y=3 w=29 h=18
+          text "1:56" Muli-Regular 14 #ffffff
+      text '86k views · 7 days a' x=0 y=184 w=144 h=16
+        text "86k views  ·  7 days ago" Muli-Regular 13 #ffffff
+      text 'Food & Drink' x=172 y=184 w=78 h=16
+        text "Food & Drink" Muli-Regular 13 #ffffff
+      text 'Baby Monitor Technol' x=0 y=160 w=194 h=20
+        text "Baby Monitor Technology" Muli-Bold 16 #ffffff
+    group 'Video' x=1450 y=80 w=250 h=200
+      rectangle 'Cover' x=0 y=0 w=250 h=150 r=14 fill=image
+      group 'Time' x=193 y=116 w=47 h=24
+        rectangle 'Rectangle' x=0 y=0 w=47 h=24 r=12 fill=#000000
+        text '4:15' x=8 y=3 w=29 h=18
+          text "4:15" Muli-Regular 14 #ffffff
+      text '123k views · 4 month' x=0 y=184 w=168 h=16
+        text "123k views  ·  4 months ago" Muli-Regular 13 #ffffff
+      text 'Dollie Blair' x=185 y=184 w=65 h=16
+        text "Dollie Blair" Muli-Regular 13 #ffffff
+      text 'Asteroids' x=0 y=160 w=73 h=20
+        text "Asteroids" Muli-Bold 16 #ffffff
+    group 'Group' x=0 y=0 w=231 h=50
+      text 'Food & Drink' x=70 y=9 w=161 h=33
+        text "Food & Drink" Muli-Bold 26 #ffffff
+      oval 'Oval' x=0 y=0 w=50 h=50 fill=image
+    text 'Recommended channel' x=250 y=19 w=229 h=20
+      text "Recommended channel for you" Muli-Regular 16 #c2c2c2
+    group 'Button' x=1256 y=16 w=154 h=40
+      rectangle 'Rectangle' x=0 y=0 w=154 h=40 r=20 fill=#ff0000
+      text 'Subscribe 2.3m' x=20 y=10 w=114 h=20
+        text "Subscribe 2.3m" Muli-Regular 16 #ffffff
+  group 'Userpic' x=1810 y=22 w=40 h=40
+    oval 'Userpic' x=0 y=0 w=40 h=40 fill=image
+  group 'Subscriptions' x=30 y=712 w=159 h=324
+    text 'Subscriptions' x=0 y=0 w=117 h=23
+      text "Subscriptions" Muli-Bold 18 #ffffff
+    group 'Users' x=0 y=53 w=159 h=271
+      group 'User 1' x=0 y=0 w=159 h=26
+        text 'Gussie Singleton' x=36 y=3 w=123 h=20
+          text "Gussie Singleton" Muli-Regular 16 #ffffff
+        oval 'Oval' x=0 y=0 w=26 h=26 fill=image
+      group 'User 2' x=0 y=49 w=130 h=26
+        text 'Nora Francis' x=36 y=3 w=94 h=20
+          text "Nora Francis" Muli-Regular 16 #ffffff
+        oval 'Oval' x=0 y=0 w=26 h=26 fill=image
+      group 'User 3' x=0 y=98 w=124 h=26
+        text 'Belle Briggs' x=36 y=3 w=88 h=20
+          text "Belle Briggs" Muli-Regular 16 #ffffff
+        oval 'Oval' x=0 y=0 w=26 h=26 fill=image
+      group 'User 4' x=0 y=147 w=138 h=26
+        text 'Eunice Cortez' x=36 y=3 w=102 h=20
+          text "Eunice Cortez" Muli-Regular 16 #ffffff
+        oval 'Oval' x=0 y=0 w=26 h=26 fill=image
+      group 'User 5' x=0 y=196 w=145 h=26
+        text 'Emma Hanson' x=36 y=3 w=109 h=20
+          text "Emma Hanson" Muli-Regular 16 #ffffff
+        oval 'Oval' x=0 y=0 w=26 h=26 fill=image
+      group 'User 6' x=0 y=245 w=117 h=26
+        text 'Leah Berry' x=36 y=3 w=81 h=20
+          text "Leah Berry" Muli-Regular 16 #ffffff
+        oval 'Oval' x=0 y=0 w=26 h=26 fill=image
+  group 'Setting' x=34 y=1140 w=84 h=20
+    text 'Setting' x=31 y=0 w=53 h=20
+      text "Setting" Muli-Regular 16 #c2c2c2
+    group 'ui-46' x=0 y=0 w=19 h=20
+      shapeGroup 'Combined-Shape' x=0 y=0 w=19 h=20 fill=#ffffff
+        shapePath 'Combined-Shape-path' x=0 y=0 w=19 h=20 fill=#000000
+        shapePath 'Combined-Shape-path' x=2 y=2 w=15 h=16 fill=#000000
+        shapePath 'Combined-Shape-path' x=6 y=7 w=6 h=6 fill=#000000
+        shapePath 'Combined-Shape-path' x=8 y=9 w=2 h=2 fill=#000000
+  symbolInstance 'Logo / Black' x=80 y=30 w=116 h=25
+  group 'Menu' x=32 y=34 w=20 h=17
+    shapeGroup 'Combined Shape' x=0 y=0 w=20 h=17 fill=#ffffff
+      shapePath 'Path' x=0 y=0 w=20 h=3 fill=#1f2022
+      shapePath 'Path' x=0 y=7 w=20 h=3 fill=#1f2022
+      shapePath 'Path' x=0 y=14 w=20 h=3 fill=#1f2022
+  group 'Arrows' x=1705 y=138 w=66 h=28
+    group 'Right' x=38 y=0 w=28 h=28
+      oval 'Oval' x=0 y=0 w=28 h=28 fill=#ffffff
+      shapePath 'Right Arrow' x=9 y=10 w=11 h=7 fill=#ffffff
+    group 'Left' x=0 y=0 w=28 h=28
+      oval 'Oval' x=0 y=0 w=28 h=28 fill=#ffffff
+      shapePath 'Left Arrow' x=8 y=10 w=11 h=7 fill=#ffffff
+  group 'Arrows' x=1705 y=448 w=66 h=28
+    group 'Right' x=38 y=0 w=28 h=28
+      oval 'Oval' x=0 y=0 w=28 h=28 fill=#ffffff
+      shapePath 'Right Arrow' x=9 y=10 w=11 h=7 fill=#ffffff
+    group 'Left' x=0 y=0 w=28 h=28
+      oval 'Oval' x=0 y=0 w=28 h=28 fill=#ffffff
+      shapePath 'Left Arrow' x=8 y=10 w=11 h=7 fill=#ffffff
+  group 'Arrows' x=1705 y=878 w=66 h=28
+    group 'Right' x=38 y=0 w=28 h=28
+      oval 'Oval' x=0 y=0 w=28 h=28 fill=#ffffff
+      shapePath 'Right Arrow' x=9 y=10 w=11 h=7 fill=#ffffff
+    group 'Left' x=0 y=0 w=28 h=28
+      oval 'Oval' x=0 y=0 w=28 h=28 fill=#ffffff
+      shapePath 'Left Arrow' x=8 y=10 w=11 h=7 fill=#ffffff
+
+## WHITE home-page  (artboard background: bg #ffffff)
+artboard 'Home Page' x=-2796 y=-257 w=1920 h=1200 fill=#ffffff
+  group 'Menu' x=31 y=114 w=134 h=540
+    group 'Favourites' x=2 y=324 w=110 h=20
+      text 'Favourites' x=32 y=0 w=78 h=20
+        text "Favourites" Muli-Regular 16 #898989
+      group 'ui-02' x=0 y=1 w=19 h=18
+        shapeGroup 'Star-7' x=0 y=0 w=19 h=18 fill=#000000
+          shapePath 'Star-7-path' x=2 y=3 w=14 h=13 fill=#000000
+          shapePath 'Star-7-path' x=0 y=0 w=19 h=18 fill=#000000
+    group 'Liked videos' x=2 y=373 w=123 h=20
+      text 'Liked videos' x=32 y=0 w=91 h=20
+        text "Liked videos" Muli-Regular 16 #898989
+      group 'ui-03' x=0 y=1 w=18 h=17
+        shapeGroup 'Combined-Shape' x=0 y=0 w=18 h=17 fill=#000000
+          shapePath 'Combined-Shape-path' x=2 y=2 w=14 h=13 fill=#000000
+          shapePath 'Combined-Shape-path' x=0 y=0 w=18 h=17 fill=#000000
+    group 'Music' x=2 y=422 w=75 h=20
+      text 'Music' x=32 y=0 w=43 h=20
+        text "Music" Muli-Regular 16 #898989
+      group 'ui-80' x=0 y=0 w=18 h=20
+        shapeGroup 'Combined-Shape' x=0 y=0 w=18 h=20 fill=#000000
+          shapePath 'Combined-Shape-path' x=6 y=2 w=10 h=4 fill=#000000
+          shapePath 'Combined-Shape-path' x=0 y=0 w=18 h=20 fill=#000000
+          shapePath 'Combined-Shape-path' x=14 y=13 w=3 h=3 fill=#000000
+          shapePath 'Combined-Shape-path' x=2 y=15 w=3 h=3 fill=#000000
+    group 'Games' x=0 y=471 w=86 h=20
+      text 'Games' x=34 y=0 w=52 h=20
+        text "Games" Muli-Regular 16 #898989
+      group 'tech-02' x=0 y=3 w=22 h=16
+        shapeGroup 'Combined-Shape' x=0 y=0 w=22 h=16 fill=#000000
+          shapePath 'Combined-Shape-path' x=0 y=0 w=22 h=16 fill=#000000
+          shapePath 'Combined-Shape-path' x=2 y=2 w=18 h=12 fill=#000000
+          shapePath 'Combined-Shape-path' x=15 y=4 w=2 h=2 fill=#000000
+          shapePath 'Combined-Shape-path' x=15 y=8 w=2 h=2 fill=#000000
+          shapePath 'Combined-Shape-path' x=16 y=6 w=2 h=2 fill=#000000
+          shapePath 'Combined-Shape-path' x=13 y=6 w=2 h=2 fill=#000000
+          shapePath 'Combined-Shape-path' x=4 y=4 w=6 h=5 fill=#000000
+          shapePath 'Combined-Shape-path' x=5 y=6 w=2 h=2 fill=#000000
+    group 'Show more' x=4 y=520 w=115 h=20
+      text 'Show more' x=30 y=0 w=85 h=20
+        text "Show more" Muli-Regular 16 #898989
+      group 'chevron-down' x=0 y=8 w=14 h=8
+        shapePath 'Path' x=0 y=0 w=13 h=8 fill=#000000
+    group 'Home' x=1 y=0 w=78 h=20
+      text 'Home' x=33 y=0 w=45 h=20
+        text "Home" Muli-Regular 16 #ff0000
+      group 'ui-71' x=0 y=0 w=20 h=19
+        shapeGroup 'Combined-Shape' x=0 y=0 w=20 h=19 fill=#ff0000
+          shapePath 'Combined-Shape-path' x=4 y=2 w=13 h=15 fill=#000000
+          shapePath 'Combined-Shape-path' x=0 y=0 w=20 h=19 fill=#000000
+          shapePath 'Combined-Shape-path' x=8 y=13 w=4 h=5 fill=#000000
+    group 'Library' x=1 y=177 w=86 h=20
+      text 'Library' x=33 y=0 w=53 h=20
+        text "Library" Muli-Regular 16 #898989
+      group 'documents-11' x=0 y=2 w=20 h=16
+        shapeGroup 'Combined-Shape' x=0 y=0 w=20 h=16 fill=#000000
+          shapePath 'Combined-Shape-path' x=2 y=2 w=16 h=12 fill=#000000
+          shapePath 'Combined-Shape-path' x=0 y=0 w=20 h=16 fill=#000000
+    group 'History' x=1 y=226 w=87 h=20
+      text 'History' x=33 y=0 w=54 h=20
+        text "History" Muli-Regular 16 #898989
+      group 'others-07' x=0 y=1 w=20 h=18
+        shapeGroup 'Combined-Shape' x=0 y=0 w=20 h=18 fill=#000000
+          shapePath 'Combined-Shape-path' x=0 y=0 w=20 h=18 fill=#000000
+          shapePath 'Combined-Shape-path' x=5 y=2 w=9 h=14 fill=#000000
+          shapePath 'Combined-Shape-path' x=2 y=14 w=2 h=2 fill=#000000
+          shapePath 'Combined-Shape-path' x=9 y=2 w=9 h=2 fill=#000000
+    group 'Watch later' x=3 y=275 w=119 h=20
+      group 'tech-25' x=0 y=1 w=17 h=19
+        shapeGroup 'Shape' x=0 y=0 w=17 h=19 fill=#000000
+          shapePath 'Shape-path' x=6 y=5 w=4 h=6 fill=#000000
+          shapePath 'Shape-path' x=0 y=0 w=17 h=19 fill=#000000
+          shapePath 'Shape-path' x=2 y=2 w=3 h=2 fill=#000000
+          shapePath 'Shape-path' x=12 y=2 w=3 h=2 fill=#000000
+          shapePath 'Shape-path' x=2 y=4 w=12 h=12 fill=#000000
+      text 'Watch later' x=31 y=0 w=88 h=20
+        text "Watch later" Muli-Regular 16 #898989
+    group 'Trending' x=3 y=48 w=96 h=21
+      text 'Trending' x=31 y=0 w=65 h=20
+        text "Trending" Muli-Regular 16 #898989
+      group 'ui-01' x=0 y=0 w=16 h=21
+        shapeGroup 'Path-957-Copy' x=0 y=0 w=16 h=21 fill=#000000
+          shapePath 'Path-957-Copy-path' x=0 y=-0 w=16 h=21 fill=#000000
+          shapePath 'Path-957-Copy-path' x=2 y=3 w=12 h=15 fill=#000000
+    group 'Subscriptions' x=2 y=97 w=132 h=20
+      text 'Subscriptions' x=32 y=0 w=100 h=20
+        text "Subscriptions" Muli-Regular 16 #898989
+      group 'ui-45' x=0 y=1 w=18 h=18
+        shapeGroup 'Combined-Shape' x=0 y=0 w=18 h=18 fill=#000000
+          shapePath 'Combined-Shape-path' x=0 y=6 w=18 h=12 fill=#000000
+          shapePath 'Combined-Shape-path' x=2 y=8 w=14 h=8 fill=#000000
+          shapePath 'Combined-Shape-path' x=4 y=0 w=10 h=2 fill=#000000
+          shapePath 'Combined-Shape-path' x=2 y=3 w=14 h=2 fill=#000000
+  group 'Icons' x=1590 y=23 w=175 h=32
+    group 'ui-11' x=148 y=6 w=22 h=26
+      shapeGroup 'Combined-Shape' x=0 y=0 w=22 h=26 fill=#000000
+        shapePath 'Combined-Shape-path' x=0 y=0 w=22 h=26 fill=#000000
+        shapePath 'Combined-Shape-path' x=10 y=22 w=2 h=1 fill=#000000
+        shapePath 'Combined-Shape-path' x=2 y=5 w=17 h=15 fill=#000000
+    shapeGroup 'Combined Shape' x=77 y=9 w=21 h=21 fill=#000000
+      shapePath 'Path' x=0 y=16 w=5 h=5 fill=#000000
+      shapePath 'Path Copy' x=8 y=16 w=5 h=5 fill=#000000
+      shapePath 'Path Copy 2' x=16 y=16 w=5 h=5 fill=#000000
+      shapePath 'Path' x=0 y=8 w=5 h=5 fill=#000000
+      shapePath 'Path Copy 3' x=0 y=0 w=5 h=5 fill=#000000
+      shapePath 'Path Copy' x=8 y=8 w=5 h=5 fill=#000000
+      shapePath 'Path Copy 4' x=8 y=0 w=5 h=5 fill=#000000
+      shapePath 'Path Copy 2' x=16 y=8 w=5 h=5 fill=#000000
+      shapePath 'Path Copy 5' x=16 y=0 w=5 h=5 fill=#000000
+    oval 'Oval' x=157 y=0 w=18 h=18 fill=#ff0000 border=#ffffff/1
+    text '3' x=163 y=1 w=8 h=15
+      text "3" Muli-Bold 12 #ffffff
+    group 'phone-18' x=0 y=9 w=27 h=20
+      shapeGroup 'Combined-Shape' x=0 y=0 w=27 h=20 fill=#000000
+        shapePath 'Combined-Shape-path' x=0 y=0 w=27 h=20 fill=#000000
+        shapePath 'Combined-Shape-path' x=2 y=2 w=14 h=15 fill=#000000
+        shapePath 'Combined-Shape-path' x=5 y=12 w=9 h=2 fill=#000000
+        shapePath 'Combined-Shape-path' x=18 y=5 w=6 h=10 fill=#000000
+  group 'Dollie Blair' x=255 y=114 w=1700 h=280
+    group 'Video' x=580 y=80 w=250 h=200
+      text 'Asteroids' x=0 y=160 w=73 h=20
+        text "Asteroids" Muli-Bold 16 #19202c
+      rectangle 'Cover' x=0 y=0 w=250 h=150 r=14 fill=image
+      text '43k views · 12 days' x=0 y=184 w=152 h=16
+        text "43k views  ·  12 days ago" Muli-Regular 13 #c2c2c2
+      text 'Dollie Blair' x=185 y=184 w=65 h=16
+        text "Dollie Blair" Muli-Regular 13 #c2c2c2
+      group 'Time' x=193 y=116 w=47 h=24
+        rectangle 'Rectangle' x=0 y=0 w=47 h=24 r=12 fill=#000000
+        text '5:32' x=8 y=3 w=29 h=18
+          text "5:32" Muli-Regular 14 #ffffff
+    group 'Arrows' x=1450 y=24 w=66 h=28
+      group 'Right' x=38 y=0 w=28 h=28
+        oval 'Oval' x=0 y=0 w=28 h=28 fill=#000000
+        shapePath 'Right Arrow' x=9 y=10 w=11 h=7 fill=#ffffff
+      group 'Left' x=0 y=0 w=28 h=28
+        oval 'Oval' x=0 y=0 w=28 h=28 fill=#000000
+        shapePath 'Left Arrow' x=8 y=10 w=11 h=7 fill=#ffffff
+    group 'Video' x=0 y=80 w=250 h=200
+      rectangle 'Cover' x=0 y=0 w=250 h=150 r=14 fill=image
+      group 'Time' x=193 y=116 w=47 h=24
+        rectangle 'Rectangle' x=0 y=0 w=47 h=24 r=12 fill=#000000
+        text '4:15' x=9 y=3 w=29 h=18
+          text "4:15" Muli-Regular 14 #ffffff
+      text '80k views · 3 days a' x=0 y=184 w=144 h=16
+        text "80k views  ·  3 days ago" Muli-Regular 13 #c2c2c2
+      text 'Dollie Blair' x=185 y=184 w=65 h=16
+        text "Dollie Blair" Muli-Regular 13 #c2c2c2
+      text 'A Brief History Of C' x=0 y=160 w=205 h=20
+        text "A Brief History Of Creation" Muli-Bold 16 #19202c
+    group 'Video' x=870 y=80 w=250 h=200
+      text '11k views · 6 months' x=0 y=184 w=160 h=16
+        text "11k views  ·  6 months ago" Muli-Regular 13 #c2c2c2
+      text 'Dollie Blair' x=185 y=184 w=65 h=16
+        text "Dollie Blair" Muli-Regular 13 #c2c2c2
+      rectangle 'Cover' x=0 y=0 w=250 h=150 r=14 fill=image
+      text 'Telescopes 101' x=0 y=160 w=116 h=20
+        text "Telescopes 101" Muli-Bold 16 #19202c
+      group 'Time' x=193 y=116 w=47 h=24
+        rectangle 'Rectangle' x=0 y=0 w=47 h=24 r=12 fill=#000000
+        text '6:40' x=8 y=3 w=29 h=18
+          text "6:40" Muli-Regular 14 #ffffff
+    group 'Video' x=290 y=80 w=250 h=200
+      text '123k views · 1 month' x=0 y=184 w=168 h=16
+        text "123k views  ·  1 months ago" Muli-Regular 13 #c2c2c2
+      text 'Dollie Blair' x=185 y=184 w=65 h=16
+        text "Dollie Blair" Muli-Regular 13 #c2c2c2
+      rectangle 'Cover' x=0 y=0 w=250 h=150 r=14 fill=image
+      text 'Selecting The Right' x=0 y=160 w=194 h=20
+        text "Selecting The Right Hotel" Muli-Bold 16 #19202c
+      group 'Time' x=193 y=116 w=47 h=24
+        rectangle 'Rectangle' x=0 y=0 w=47 h=24 r=12 fill=#000000
+        text '8:00' x=8 y=3 w=29 h=18
+          text "8:00" Muli-Regular 14 #ffffff
+    group 'Video' x=1160 y=80 w=250 h=200
+      text '18k views · 2 days a' x=0 y=184 w=144 h=16
+        text "18k views  ·  2 days ago" Muli-Regular 13 #c2c2c2
+      text 'Dollie Blair' x=185 y=184 w=65 h=16
+        text "Dollie Blair" Muli-Regular 13 #c2c2c2
+      rectangle 'Cover' x=0 y=0 w=250 h=150 r=14 fill=image
+      text 'Medical Care Is Just' x=0 y=160 w=150 h=20
+        text "Medical Care Is Just" Muli-Bold 16 #19202c
+      group 'Time' x=193 y=116 w=47 h=24
+        rectangle 'Rectangle' x=0 y=0 w=47 h=24 r=12 fill=#000000
+        text '1:45' x=8 y=3 w=29 h=18
+          text "1:45" Muli-Regular 14 #ffffff
+    group 'Video' x=1450 y=80 w=250 h=200
+      text '67k views · 4 months' x=0 y=184 w=160 h=16
+        text "67k views  ·  4 months ago" Muli-Regular 13 #c2c2c2
+      text 'Dollie Blair' x=185 y=184 w=65 h=16
+        text "Dollie Blair" Muli-Regular 13 #c2c2c2
+      rectangle 'Cover' x=0 y=0 w=250 h=150 r=14 fill=image
+      text 'Moon Gazing' x=0 y=160 w=101 h=20
+        text "Moon Gazing" Muli-Bold 16 #19202c
+      group 'Time' x=193 y=116 w=47 h=24
+        rectangle 'Rectangle' x=0 y=0 w=47 h=24 r=12 fill=#000000
+        text '2:12' x=8 y=3 w=29 h=18
+          text "2:12" Muli-Regular 14 #ffffff
+    group 'Dollie Blair' x=0 y=0 w=205 h=50
+      text 'Dollie Blair' x=70 y=9 w=135 h=33
+        text "Dollie Blair" Muli-Bold 26 #19202c
+      oval 'Oval' x=0 y=0 w=50 h=50 fill=image
+  group 'Search' x=255 y=20 w=830 h=44
+    rectangle 'Rectangle' x=0 y=0 w=830 h=44 r=22 fill=#ebebeb
+    text 'Search' x=23 y=12 w=52 h=20
+      text "Search" Muli-Regular 16 #30384c
+    group 'search' x=794 y=13 w=19 h=19
+      shapeGroup 'Shape' x=0 y=0 w=18 h=18 fill=#000000
+        shapePath 'Path' x=2 y=2 w=12 h=12
+        shapePath 'Path' x=0 y=0 w=18 h=18
+  group 'Recommended' x=255 y=443 w=1700 h=363
+    group 'Arrows' x=1450 y=5 w=66 h=28
+      group 'Right' x=38 y=0 w=28 h=28
+        oval 'Oval' x=0 y=0 w=28 h=28 fill=#000000
+        shapePath 'Right Arrow' x=9 y=10 w=11 h=7 fill=#ffffff
+      group 'Left' x=0 y=0 w=28 h=28
+        oval 'Oval' x=0 y=0 w=28 h=28 fill=#000000
+        shapePath 'Left Arrow' x=8 y=10 w=11 h=7 fill=#ffffff
+    group 'Video' x=0 y=63 w=540 h=300
+      text '34k views · 5 months' x=0 y=285 w=148 h=15
+        text "34k views  ·  5 months ago" Muli-Regular 12 #c2c2c2
+      text 'Gussie French' x=462 y=285 w=78 h=15
+        text "Gussie French" Muli-Regular 12 #c2c2c2
+      text 'Dude You Re Getting' x=0 y=260 w=253 h=20
+        text "Dude You Re Getting A Telescope" Muli-Bold 16 #19202c
+      rectangle 'Cover' x=0 y=0 w=540 h=250 r=14 fill=image
+      group 'Time' x=483 y=216 w=47 h=24
+        rectangle 'Rectangle' x=0 y=0 w=47 h=24 r=12 fill=#000000
+        text '3:40' x=8 y=3 w=29 h=18
+          text "3:40" Muli-Regular 14 #ffffff
+    group 'Video' x=580 y=63 w=540 h=300
+      text '54k views · 11 month' x=0 y=285 w=155 h=15
+        text "54k views  ·  11 months ago" Muli-Regular 12 #c2c2c2
+      text 'Edward Osborne' x=446 y=285 w=94 h=15
+        text "Edward Osborne" Muli-Regular 12 #c2c2c2
+      text 'Moon Gazing' x=0 y=260 w=101 h=20
+        text "Moon Gazing" Muli-Bold 16 #19202c
+      text 'Dollie Blair' x=230 y=65 w=60 h=15
+        text "Dollie Blair" Muli-Regular 12 #ff0000
+      rectangle 'Cover' x=0 y=0 w=540 h=250 r=14 fill=image
+      group 'Time' x=483 y=216 w=47 h=24
+        rectangle 'Rectangle' x=0 y=0 w=47 h=24 r=12 fill=#000000
+        text '2:12' x=9 y=3 w=29 h=18
+          text "2:12" Muli-Regular 14 #ffffff
+    group 'Video' x=1160 y=63 w=540 h=300
+      text '125k views · 4 month' x=0 y=285 w=155 h=15
+        text "125k views  ·  4 months ago" Muli-Regular 12 #c2c2c2
+      text 'Dollie Blair' x=480 y=285 w=60 h=15
+        text "Dollie Blair" Muli-Regular 12 #c2c2c2
+      text 'Moon Gazing' x=0 y=260 w=101 h=20
+        text "Moon Gazing" Muli-Bold 16 #19202c
+      text 'Dollie Blair' x=230 y=65 w=60 h=15
+        text "Dollie Blair" Muli-Regular 12 #ff0000
+      rectangle 'Cover' x=0 y=0 w=540 h=250 r=14 fill=image
+      group 'Time' x=483 y=216 w=47 h=24
+        rectangle 'Rectangle' x=0 y=0 w=47 h=24 r=12 fill=#000000
+        text '2:12' x=8 y=3 w=29 h=18
+          text "2:12" Muli-Regular 14 #ffffff
+    text 'Recommended' x=0 y=0 w=185 h=33
+      text "Recommended" Muli-Bold 26 #19202c
+  group 'Food & Drink' x=255 y=856 w=1700 h=280
+    group 'Arrows' x=1450 y=22 w=66 h=28
+      group 'Right' x=38 y=0 w=28 h=28
+        oval 'Oval' x=0 y=0 w=28 h=28 fill=#000000
+        shapePath 'Right Arrow' x=9 y=10 w=11 h=7 fill=#ffffff
+      group 'Left' x=0 y=0 w=28 h=28
+        oval 'Oval' x=0 y=0 w=28 h=28 fill=#000000
+        shapePath 'Left Arrow' x=8 y=10 w=11 h=7 fill=#ffffff
+    group 'Video' x=0 y=80 w=250 h=200
+      rectangle 'Cover' x=0 y=0 w=250 h=150 r=14 fill=image
+      group 'Time' x=193 y=116 w=47 h=24
+        rectangle 'Rectangle' x=0 y=0 w=47 h=24 r=12 fill=#000000
+        text '7:36' x=8 y=3 w=29 h=18
+          text "7:36" Muli-Regular 14 #ffffff
+      text '240k views · 4 month' x=0 y=184 w=168 h=16
+        text "240k views  ·  4 months ago" Muli-Regular 13 #c2c2c2
+      text 'Food & Drink' x=172 y=184 w=78 h=16
+        text "Food & Drink" Muli-Regular 13 #c2c2c2
+      text 'Astronomy Or Astrolo' x=0 y=160 w=186 h=20
+        text "Astronomy Or Astrology" Muli-Bold 16 #19202c
+    group 'Video' x=290 y=80 w=250 h=200
+      rectangle 'Cover' x=0 y=0 w=250 h=150 r=14 fill=image
+      group 'Time' x=193 y=116 w=47 h=24
+        rectangle 'Rectangle' x=0 y=0 w=47 h=24 r=12 fill=#000000
+        text '2:19' x=8 y=3 w=29 h=18
+          text "2:19" Muli-Regular 14 #ffffff
+      text '13k views · 15 days' x=0 y=184 w=152 h=16
+        text "13k views  ·  15 days ago" Muli-Regular 13 #c2c2c2
+      text 'Food & Drink' x=172 y=184 w=78 h=16
+        text "Food & Drink" Muli-Regular 13 #c2c2c2
+      text 'Advertising Outdoors' x=0 y=158 w=164 h=20
+        text "Advertising Outdoors" Muli-Bold 16 #19202c
+    group 'Video' x=580 y=80 w=250 h=200
+      rectangle 'Cover' x=0 y=0 w=250 h=150 r=14 fill=image
+      group 'Time' x=193 y=116 w=47 h=24
+        rectangle 'Rectangle' x=0 y=0 w=47 h=24 r=12 fill=#000000
+        text '9:05' x=8 y=3 w=29 h=18
+          text "9:05" Muli-Regular 14 #ffffff
+      text '1k views · 11 months' x=0 y=184 w=160 h=16
+        text "1k views  ·  11 months ago" Muli-Regular 13 #c2c2c2
+      text 'Food & Drink' x=172 y=184 w=78 h=16
+        text "Food & Drink" Muli-Regular 13 #c2c2c2
+      text 'Radio Astronomy' x=0 y=160 w=133 h=20
+        text "Radio Astronomy" Muli-Bold 16 #19202c
+    group 'Video' x=870 y=80 w=250 h=200
+      rectangle 'Cover' x=0 y=0 w=250 h=150 r=14 fill=image
+      group 'Time' x=193 y=116 w=47 h=24
+        rectangle 'Rectangle' x=0 y=0 w=47 h=24 r=12 fill=#000000
+        text '3:40' x=8 y=3 w=29 h=18
+          text "3:40" Muli-Regular 14 #ffffff
+      text '45k views · 2 months' x=0 y=184 w=160 h=16
+        text "45k views  ·  2 months ago" Muli-Regular 13 #c2c2c2
+      text 'Food & Drink' x=172 y=184 w=78 h=16
+        text "Food & Drink" Muli-Regular 13 #c2c2c2
+      text 'A Good Autoresponder' x=0 y=160 w=176 h=20
+        text "A Good Autoresponder" Muli-Bold 16 #19202c
+    group 'Video' x=1160 y=80 w=250 h=200
+      rectangle 'Cover' x=0 y=0 w=250 h=150 r=14 fill=image
+      group 'Time' x=193 y=116 w=47 h=24
+        rectangle 'Rectangle' x=0 y=0 w=47 h=24 r=12 fill=#000000
+        text '1:56' x=9 y=3 w=29 h=18
+          text "1:56" Muli-Regular 14 #ffffff
+      text '86k views · 7 days a' x=0 y=184 w=144 h=16
+        text "86k views  ·  7 days ago" Muli-Regular 13 #c2c2c2
+      text 'Food & Drink' x=172 y=184 w=78 h=16
+        text "Food & Drink" Muli-Regular 13 #c2c2c2
+      text 'Baby Monitor Technol' x=0 y=160 w=194 h=20
+        text "Baby Monitor Technology" Muli-Bold 16 #19202c
+    group 'Video' x=1450 y=80 w=250 h=200
+      rectangle 'Cover' x=0 y=0 w=250 h=150 r=14 fill=image
+      group 'Time' x=193 y=116 w=47 h=24
+        rectangle 'Rectangle' x=0 y=0 w=47 h=24 r=12 fill=#000000
+        text '4:15' x=8 y=3 w=29 h=18
+          text "4:15" Muli-Regular 14 #ffffff
+      text '123k views · 4 month' x=0 y=184 w=168 h=16
+        text "123k views  ·  4 months ago" Muli-Regular 13 #c2c2c2
+      text 'Dollie Blair' x=185 y=184 w=65 h=16
+        text "Dollie Blair" Muli-Regular 13 #c2c2c2
+      text 'Asteroids' x=0 y=160 w=73 h=20
+        text "Asteroids" Muli-Bold 16 #19202c
+    group 'Group' x=0 y=0 w=231 h=50
+      text 'Food & Drink' x=70 y=9 w=161 h=33
+        text "Food & Drink" Muli-Bold 26 #19202c
+      oval 'Oval' x=0 y=0 w=50 h=50 fill=image
+    text 'Recommended channel' x=250 y=19 w=229 h=20
+      text "Recommended channel for you" Muli-Regular 16 #c2c2c2
+    group 'Button' x=1256 y=16 w=154 h=40
+      rectangle 'Rectangle' x=0 y=0 w=154 h=40 r=20 fill=#ff0000
+      text 'Subscribe 2.3m' x=20 y=10 w=114 h=20
+        text "Subscribe 2.3m" Muli-Regular 16 #ffffff
+  group 'Userpic' x=1810 y=22 w=40 h=40
+    oval 'Userpic' x=0 y=0 w=40 h=40 fill=image
+  group 'Subscriptions' x=30 y=712 w=159 h=324
+    text 'Subscriptions' x=0 y=0 w=117 h=23
+      text "Subscriptions" Muli-Bold 18 #000000
+    group 'Users' x=0 y=53 w=159 h=271
+      group 'User 1' x=0 y=0 w=159 h=26
+        text 'Gussie Singleton' x=36 y=3 w=123 h=20
+          text "Gussie Singleton" Muli-Regular 16 #898989
+        oval 'Oval' x=0 y=0 w=26 h=26 fill=image
+      group 'User 2' x=0 y=49 w=130 h=26
+        text 'Nora Francis' x=36 y=3 w=94 h=20
+          text "Nora Francis" Muli-Regular 16 #898989
+        oval 'Oval' x=0 y=0 w=26 h=26 fill=image
+      group 'User 3' x=0 y=98 w=124 h=26
+        text 'Belle Briggs' x=36 y=3 w=88 h=20
+          text "Belle Briggs" Muli-Regular 16 #898989
+        oval 'Oval' x=0 y=0 w=26 h=26 fill=image
+      group 'User 4' x=0 y=147 w=138 h=26
+        text 'Eunice Cortez' x=36 y=3 w=102 h=20
+          text "Eunice Cortez" Muli-Regular 16 #898989
+        oval 'Oval' x=0 y=0 w=26 h=26 fill=image
+      group 'User 5' x=0 y=196 w=145 h=26
+        text 'Emma Hanson' x=36 y=3 w=109 h=20
+          text "Emma Hanson" Muli-Regular 16 #898989
+        oval 'Oval' x=0 y=0 w=26 h=26 fill=image
+      group 'User 6' x=0 y=245 w=117 h=26
+        text 'Leah Berry' x=36 y=3 w=81 h=20
+          text "Leah Berry" Muli-Regular 16 #898989
+        oval 'Oval' x=0 y=0 w=26 h=26 fill=image
+  group 'Setting' x=34 y=1140 w=84 h=20
+    text 'Setting' x=31 y=0 w=53 h=20
+      text "Setting" Muli-Regular 16 #c2c2c2
+    group 'ui-46' x=0 y=0 w=19 h=20
+      shapeGroup 'Combined-Shape' x=0 y=0 w=19 h=20 fill=#000000
+        shapePath 'Combined-Shape-path' x=0 y=0 w=19 h=20 fill=#000000
+        shapePath 'Combined-Shape-path' x=2 y=2 w=15 h=16 fill=#000000
+        shapePath 'Combined-Shape-path' x=6 y=7 w=6 h=6 fill=#000000
+        shapePath 'Combined-Shape-path' x=8 y=9 w=2 h=2 fill=#000000
+  symbolInstance 'Logo / Black' x=80 y=30 w=116 h=25
+  group 'Menu' x=32 y=34 w=20 h=17
+    shapeGroup 'Combined Shape' x=0 y=0 w=20 h=17 fill=#1f2022
+      shapePath 'Path' x=0 y=0 w=20 h=3 fill=#1f2022
+      shapePath 'Path' x=0 y=7 w=20 h=3 fill=#1f2022
+      shapePath 'Path' x=0 y=14 w=20 h=3 fill=#1f2022
