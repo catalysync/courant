@@ -20,7 +20,7 @@
 # cloudflare / opennext
 /.open-next/
 /.wrangler/
-cloudflare-env.d.ts
+# cloudflare-env.d.ts is hand-written and committed (the build type-checks against it)
 
 # production
 /build
@@ -47,3 +47,4 @@ next-env.d.ts
 
 # local secrets
 .dev.vars
+wrangler.pr.generated.json

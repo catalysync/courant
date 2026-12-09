@@ -21,5 +21,20 @@
   ],
   "queues": {
     "consumers": [{ "queue": "courant-jobs" }]
+  },
+  "env": {
+    "staging": {
+      "durable_objects": {
+        "bindings": [{ "name": "WATCH_ROOM", "class_name": "WatchRoom" }]
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "courant-staging",
+          "database_id": "f4409ba0-5220-4a3e-8dcd-2d8a14108eac"
+        }
+      ],
+      "queues": { "consumers": [{ "queue": "courant-staging-jobs" }] }
+    }
   }
 }
