@@ -1,4 +1,8 @@
 #!/usr/bin/env node
+// Staging and previews sit behind Cloudflare Access; send the service token when present.
+const accessHeaders = process.env.CF_ACCESS_CLIENT_ID
+  ? { "CF-Access-Client-Id": process.env.CF_ACCESS_CLIENT_ID, "CF-Access-Client-Secret": process.env.CF_ACCESS_CLIENT_SECRET ?? "" }
+  : {};
 // Smoke test of a deployed Courant (staging or a PR preview). No dependencies; Node 20+.
 //   node scripts/deploy/smoke.mjs https://staging.courant.nagara.cloud
 // Checks: public pages, health, tRPC (D1 read), and the auth flow (sign up -> session -> sign out -> sign in)
@@ -15,7 +19,7 @@ const ok = (name, cond, extra = "") => {
 };
 const t = async (path, init = {}) => {
   const t0 = Date.now();
-  const r = await fetch(base + path, { redirect: "manual", ...init, headers: { origin: base, ...(init.headers ?? {}) } });
+  const r = await fetch(base + path, { redirect: "manual", ...init, headers: { origin: base, ...accessHeaders, ...(init.headers ?? {}) } });
   return { r, ms: Date.now() - t0, body: await r.text() };
 };
 

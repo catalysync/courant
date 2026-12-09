@@ -37,3 +37,7 @@ Depot CI secrets listed at the top of each file exist. Production is promoted by
 
 `d1_reorder.py` makes a `wrangler d1 export` dump importable into an empty D1 (used for the prod copy rehearsal).
 `.npmrc` sets `legacy-peer-deps` (fumadocs-core wants zod 4 as an optional peer; the app is on zod 3).
+
+## Access protection (staging and previews)
+
+`staging.courant.nagara.cloud` and every `*.review.nagara.cloud` preview are behind a Cloudflare Access application: one-time PIN for the owner emails, plus the service token `courant-smoke` for tests and bots. Production (`courant.nagara.cloud`) stays public. The token is in `~/.config/nagara/courant-cf-access-staging.env` (0600, `CF_ACCESS_CLIENT_ID` / `CF_ACCESS_CLIENT_SECRET`); `smoke.mjs` sends it automatically when those are set. Depot CI needs the same two values as secrets for previews and staging smoke.
